@@ -1,0 +1,27 @@
+[Running] node "/home/anurag07raj/main.js"
+Promise { <pending> }
+node:internal/process/promises:394
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+[TypeError: Failed to parse URL from link] {
+  [cause]: TypeError: Invalid URL
+      at new URL (node:internal/url:895:25)
+      at new Request (node:internal/deps/undici/undici:12107:25)
+      at fetch (node:internal/deps/undici/undici:13032:25)
+      at fetch (node:internal/deps/undici/undici:17857:10)
+      at fetch (node:internal/bootstrap/web/exposed-window-or-worker:83:12)
+      at main (/home/anurag07raj/main.js:2:22)
+      at Object.<anonymous> (/home/anurag07raj/main.js:5:13)
+      at Module._compile (node:internal/modules/cjs/loader:1929:14)
+      at Object..js (node:internal/modules/cjs/loader:2060:10)
+      at Module.load (node:internal/modules/cjs/loader:1651:32) {
+    code: 'ERR_INVALID_URL',
+    input: 'link'
+  }
+}
+
+Node.js v24.21.0
+
+[Done] exited with code=1 in 0.129 seconds
+

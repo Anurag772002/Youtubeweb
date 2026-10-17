@@ -1,0 +1,22 @@
+2026-10-16 18:25:14.926 [info] read schema from vscode: vscode://schemas/vscode-extensions
+2026-10-16 18:25:16.057 [info] read schema from vscode: vscode://schemas/settings/configurationDefaults
+2026-10-16 18:25:16.063 [info] read schema from vscode: vscode://schemas/toolsParameters
+2026-10-16 18:25:16.215 [info] schema change detected vscode://schemas/settings/configurationDefaults
+2026-10-16 18:25:17.141 [info] schema change detected vscode://schemas/settings/configurationDefaults
+2026-10-16 18:25:17.790 [info] read schema from vscode: vscode://schemas/settings/resourceLanguage
+2026-10-16 18:25:17.918 [info] read schema from vscode: vscode://schemas/token-styling
+2026-10-16 18:25:17.938 [info] read schema from vscode: vscode://schemas/textmate-colors
+2026-10-16 18:25:17.981 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-10-16 18:25:19.453 [info] read schema from vscode: vscode://schemas/vscode-extensions
+2026-10-16 18:25:19.928 [info] read schema from vscode: vscode://schemas/settings/configurationDefaults
+2026-10-16 18:25:21.146 [info] schema change detected vscode://schemas/settings/resourceLanguage
+2026-10-16 18:25:21.286 [info] schema change detected vscode://schemas/settings/configurationDefaults
+2026-10-16 18:25:21.873 [info] read schema from vscode: vscode://schemas/vscode-extensions
+2026-10-16 18:25:22.307 [info] read schema from vscode: vscode://schemas/settings/configurationDefaults
+2026-10-16 18:25:23.010 [info] read schema from vscode: vscode://schemas/settings/resourceLanguage
+2026-10-16 18:25:25.971 [info] schema change detected vscode://schemas/settings/configurationDefaults
+2026-10-16 18:25:25.991 [info] read schema from vscode: vscode://schemas/vscode-extensions
+2026-10-16 18:25:27.536 [info] read schema from vscode: vscode://schemas/settings/configurationDefaults
+2026-10-16 18:25:42.282 [info] schema change detected vscode://schemas/settings/configurationDefaults
+2026-10-16 18:25:42.286 [info] read schema from vscode: vscode://schemas/vscode-extensions
+2026-10-16 18:25:42.666 [info] read schema from vscode: vscode://schemas/settings/configurationDefaults

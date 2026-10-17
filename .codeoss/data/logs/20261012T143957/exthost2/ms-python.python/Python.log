@@ -1,0 +1,28 @@
+2026-10-12 14:44:57.050 [info] Starting Environment refresh
+2026-10-12 14:44:57.050 [info] Searching for interpreters in posix paths locator
+2026-10-12 14:44:57.095 [info] Searching for pyenv environments
+2026-10-12 14:44:57.095 [info] Searching for conda environments
+2026-10-12 14:44:57.096 [info] Searching for global virtual environments
+2026-10-12 14:44:57.096 [info] Searching for custom virtual environments
+2026-10-12 14:44:57.201 [info] Skipping ActivatedEnv Detection:  process.env.VSCODE_CLI !== '1'
+2026-10-12 14:44:57.202 [info] Skipping ActivatedEnv Detection:  process.env.VSCODE_CLI !== '1'
+2026-10-12 14:44:57.213 [info] pyenv is not installed
+2026-10-12 14:44:57.213 [info] Finished searching for pyenv environments: 162 milliseconds
+2026-10-12 14:44:57.216 [info] Finished searching for custom virtual envs: 158 milliseconds
+2026-10-12 14:44:57.247 [info] > conda info --json
+2026-10-12 14:44:57.263 [info] Finished searching for global virtual envs: 206 milliseconds
+2026-10-12 14:44:57.265 [info] Found: /bin/python --> /bin/python3.12
+2026-10-12 14:44:57.267 [info] Found: /bin/python3 --> /bin/python3.12
+2026-10-12 14:44:57.267 [info] Found: /bin/python3.12 --> /bin/python3.12
+2026-10-12 14:44:57.280 [info] Found: /usr/bin/python --> /usr/bin/python3.12
+2026-10-12 14:44:57.280 [info] Found: /usr/bin/python3 --> /usr/bin/python3.12
+2026-10-12 14:44:57.280 [info] Found: /usr/bin/python3.12 --> /usr/bin/python3.12
+2026-10-12 14:44:57.337 [info] Finished searching for interpreters in posix paths locator: 283 milliseconds
+2026-10-12 14:44:57.337 [info] > /bin/python -I /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/get_output_via_markers.py /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/interpreterInfo.py
+2026-10-12 14:44:57.394 [info] > /usr/bin/python -I /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/get_output_via_markers.py /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/interpreterInfo.py
+2026-10-12 14:44:57.394 [info] Environments refresh paths discovered (event): 357 milliseconds
+2026-10-12 14:44:57.394 [info] Environments refresh paths discovered: 357 milliseconds
+2026-10-12 14:44:57.514 [info] Environments refresh finished (event): 477 milliseconds
+2026-10-12 14:44:57.525 [info] Environment refresh took 492 milliseconds
+2026-10-12 14:44:57.536 [info] Python interpreter path: /bin/python
+2026-10-12 14:45:00.788 [info] Starting Jedi language server for default.

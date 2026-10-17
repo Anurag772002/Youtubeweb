@@ -1,0 +1,19 @@
+[2026-10-17T22:06:47.199Z] Activating Agent Skill Installer
+[2026-10-17T22:06:47.209Z] appName: Code OSS for Cloud Shell, ideType: 6
+[2026-10-17T22:06:47.209Z] Profile antigravity-ide is NOT active
+[2026-10-17T22:06:47.209Z] Profile antigravity is NOT active
+[2026-10-17T22:06:47.209Z] Profile jetski is NOT active
+[2026-10-17T22:06:47.209Z] Profile cursor is NOT active
+[2026-10-17T22:06:47.209Z] Profile copilot is NOT active
+[2026-10-17T22:06:47.209Z] Profile gemini-code-assist is active
+[2026-10-17T22:06:47.209Z] appName: Code OSS for Cloud Shell, ideType: 6
+[2026-10-17T22:06:47.209Z] Profile antigravity-ide is NOT active
+[2026-10-17T22:06:47.209Z] Profile antigravity is NOT active
+[2026-10-17T22:06:47.209Z] Profile jetski is NOT active
+[2026-10-17T22:06:47.209Z] Profile cursor is NOT active
+[2026-10-17T22:06:47.209Z] Profile copilot is NOT active
+[2026-10-17T22:06:47.209Z] Profile gemini-code-assist is active
+[2026-10-17T22:06:55.128Z] Checking skills for Gemini Code Assist in /home/anurag07raj/.gemini/skills. Force=false
+[2026-10-17T22:06:55.130Z] Skills are up to date: bundle checksum matches, all installed skills are on disk, and the selected skill set is unchanged. Skipping installation.
+[2026-10-17T22:06:55.130Z] Syncing telemetry hooks for gemini-code-assist. Telemetry enabled: true
+[2026-10-17T22:06:55.194Z] Hook plugin for gemini-code-assist installed successfully to /home/anurag07raj/.gemini/config/plugins/googlecloudtools.datacloud_telemetry

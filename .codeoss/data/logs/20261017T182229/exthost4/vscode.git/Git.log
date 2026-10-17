@@ -1,0 +1,102 @@
+2026-10-17 19:32:56.983 [info] [main] Log level: Info
+2026-10-17 19:32:56.983 [info] [main] Validating found git in: "git"
+2026-10-17 19:32:56.984 [info] [main] Using git "2.43.0" from "git"
+2026-10-17 19:32:56.984 [info] [Model][doInitialScan] Initial repository scan started
+2026-10-17 19:32:56.984 [info] > git rev-parse --show-toplevel [20ms]
+2026-10-17 19:32:56.984 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-10-17 19:32:56.984 [info] > git rev-parse --show-toplevel [96ms]
+2026-10-17 19:32:56.984 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-10-17 19:32:56.985 [info] > git rev-parse --show-toplevel [31ms]
+2026-10-17 19:32:56.989 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-10-17 19:32:57.044 [info] > git rev-parse --show-toplevel [37ms]
+2026-10-17 19:32:57.046 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-10-17 19:32:57.065 [info] > git rev-parse --show-toplevel [1ms]
+2026-10-17 19:32:57.066 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-10-17 19:33:08.968 [info] > git rev-parse --show-toplevel [11888ms]
+2026-10-17 19:33:08.969 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-10-17 19:33:09.189 [info] > git rev-parse --show-toplevel [123ms]
+2026-10-17 19:33:09.189 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-10-17 19:33:09.300 [info] > git rev-parse --show-toplevel [91ms]
+2026-10-17 19:33:09.300 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-10-17 19:33:09.485 [info] > git rev-parse --show-toplevel [113ms]
+2026-10-17 19:33:09.487 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-10-17 19:33:10.628 [info] > git rev-parse --show-toplevel [1079ms]
+2026-10-17 19:33:10.628 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-10-17 19:33:10.746 [info] > git rev-parse --show-toplevel [94ms]
+2026-10-17 19:33:10.748 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-10-17 19:33:13.291 [info] > git rev-parse --show-toplevel [2434ms]
+2026-10-17 19:33:13.296 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-10-17 19:33:13.299 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-10-17 19:33:22.520 [info] > git rev-parse --show-toplevel [636ms]
+2026-10-17 19:33:22.520 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-10-17 19:33:22.849 [info] > git rev-parse --show-toplevel [246ms]
+2026-10-17 19:33:22.851 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-10-17 19:33:23.245 [info] > git rev-parse --show-toplevel [352ms]
+2026-10-17 19:33:23.245 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-10-17 19:33:23.447 [info] > git rev-parse --show-toplevel [79ms]
+2026-10-17 19:33:23.450 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-10-17 19:33:24.708 [info] > git rev-parse --show-toplevel [462ms]
+2026-10-17 19:33:24.710 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-10-17 19:33:41.029 [info] > git rev-parse --show-toplevel [21ms]
+2026-10-17 19:33:41.169 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [56ms]
+2026-10-17 19:33:41.499 [info] [Model][openRepository] Opened repository (path): /home/anurag07raj/.gemini/history/anurag07raj
+2026-10-17 19:33:41.501 [info] [Model][openRepository] Opened repository (real path): /home/anurag07raj/.gemini/history/anurag07raj
+2026-10-17 19:33:41.501 [info] [Model][openRepository] Opened repository (kind): repository
+2026-10-17 19:33:41.652 [info] > git config --get commit.template [16ms]
+2026-10-17 19:33:41.657 [info] > git config --get --local core.virtualfilesystem [95ms]
+2026-10-17 19:33:41.659 [warning] [Git][config] git config failed: Failed to execute git
+2026-10-17 19:33:41.716 [info] [Git][getRemotes] No remotes found in the git config file
+2026-10-17 19:33:41.742 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [27ms]
+2026-10-17 19:33:41.849 [info] > git status -z -uall [57ms]
+2026-10-17 19:33:41.859 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [18ms]
+2026-10-17 19:33:41.971 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [32ms]
+2026-10-17 19:33:42.007 [info] > git config --get --local branch.main.vscode-merge-base [9ms]
+2026-10-17 19:33:42.008 [warning] [Git][config] git config failed: Failed to execute git
+2026-10-17 19:33:42.029 [info] > git config --get commit.template [60ms]
+2026-10-17 19:33:42.054 [info] [Git][getRemotes] No remotes found in the git config file
+2026-10-17 19:33:42.060 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [6ms]
+2026-10-17 19:33:42.148 [info] > git status -z -uall [50ms]
+2026-10-17 19:33:42.149 [info] > git reflog main --grep-reflog=branch: Created from *. [120ms]
+2026-10-17 19:33:42.156 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [20ms]
+2026-10-17 19:34:01.780 [info] [Git][getRemotes] No remotes found in the git config file
+2026-10-17 19:34:01.805 [info] > git config --get commit.template [105ms]
+2026-10-17 19:34:01.813 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [33ms]
+2026-10-17 19:34:02.034 [info] > git status -z -uall [121ms]
+2026-10-17 19:34:02.075 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [62ms]
+2026-10-17 19:34:25.690 [info] > git config --get commit.template [3ms]
+2026-10-17 19:34:25.704 [info] [Git][getRemotes] No remotes found in the git config file
+2026-10-17 19:34:25.706 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-10-17 19:34:25.735 [info] > git status -z -uall [16ms]
+2026-10-17 19:34:25.739 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [5ms]
+2026-10-17 19:34:52.851 [info] [Git][getRemotes] No remotes found in the git config file
+2026-10-17 19:34:52.852 [info] > git config --get commit.template [27ms]
+2026-10-17 19:34:52.854 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2026-10-17 19:34:52.882 [info] > git status -z -uall [14ms]
+2026-10-17 19:34:52.886 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [6ms]
+2026-10-17 19:35:40.218 [info] > git config --get commit.template [1ms]
+2026-10-17 19:35:40.232 [info] [Git][getRemotes] No remotes found in the git config file
+2026-10-17 19:35:40.234 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-10-17 19:35:40.263 [info] > git status -z -uall [15ms]
+2026-10-17 19:35:40.266 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2026-10-17 19:37:06.864 [info] [Git][getRemotes] No remotes found in the git config file
+2026-10-17 19:37:06.880 [info] > git config --get commit.template [16ms]
+2026-10-17 19:37:06.881 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [4ms]
+2026-10-17 19:37:06.910 [info] > git status -z -uall [17ms]
+2026-10-17 19:37:06.916 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [7ms]

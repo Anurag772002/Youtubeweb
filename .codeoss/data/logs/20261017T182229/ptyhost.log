@@ -1,0 +1,5 @@
+2026-10-17 18:32:16.464 [info] Expanding terminal instance, old id 3c39e684-1 -> new id undefined
+2026-10-17 18:32:45.667 [warning] Persistent process "1": Process had no disconnect runners but was an orphan
+2026-10-17 18:32:45.667 [info] Persistent process reconnection "1"
+2026-10-17 18:32:45.885 [info] Persistent process "1": Replaying 368 chars and 1 size events
+2026-10-17 19:32:53.712 [info] Expanding terminal instance, old id 3c39e684-1 -> new id undefined

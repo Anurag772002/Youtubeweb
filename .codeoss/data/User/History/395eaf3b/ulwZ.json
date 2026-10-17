@@ -1,0 +1,17 @@
+{
+  "dependencies": {
+    "typescript": "^7.0.2"
+  },
+  "scripts": {
+      "build":"tsc -b",
+     "start":"node ./dist/main.js",
+     "dev":"npm run build && npm run start"
+  },
+  "name": "anurag07raj",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "keywords": [],
+  "type": "module",
+  "types": "./main.d.ts"
+}

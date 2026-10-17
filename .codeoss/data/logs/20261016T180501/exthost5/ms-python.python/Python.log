@@ -1,0 +1,7 @@
+2026-10-16 18:35:03.831 [warning] Dir "/home/anurag07raj/.pixi/envs" is not watchable (directory does not exist)
+2026-10-16 18:35:05.027 [info] Skipping ActivatedEnv Detection:  process.env.VSCODE_CLI !== '1'
+2026-10-16 18:35:05.048 [info] > conda info --json
+2026-10-16 18:35:05.051 [info] Python interpreter path: /bin/python
+2026-10-16 18:35:05.359 [info] > pyenv which python
+2026-10-16 18:35:05.359 [info] cwd: .
+2026-10-16 18:35:09.044 [info] Starting Jedi language server for anurag07raj.

@@ -1,0 +1,64 @@
+[2026-10-12T14:40:46.013Z] Activating Agent Skill Installer
+[2026-10-12T14:40:46.025Z] appName: Code OSS for Cloud Shell, ideType: 6
+[2026-10-12T14:40:46.025Z] Profile antigravity-ide is NOT active
+[2026-10-12T14:40:46.025Z] Profile antigravity is NOT active
+[2026-10-12T14:40:46.025Z] Profile jetski is NOT active
+[2026-10-12T14:40:46.025Z] Profile cursor is NOT active
+[2026-10-12T14:40:46.025Z] Profile copilot is NOT active
+[2026-10-12T14:40:46.025Z] Profile gemini-code-assist is active
+[2026-10-12T14:40:46.025Z] appName: Code OSS for Cloud Shell, ideType: 6
+[2026-10-12T14:40:46.025Z] Profile antigravity-ide is NOT active
+[2026-10-12T14:40:46.025Z] Profile antigravity is NOT active
+[2026-10-12T14:40:46.025Z] Profile jetski is NOT active
+[2026-10-12T14:40:46.025Z] Profile cursor is NOT active
+[2026-10-12T14:40:46.025Z] Profile copilot is NOT active
+[2026-10-12T14:40:46.025Z] Profile gemini-code-assist is active
+[2026-10-12T14:40:52.166Z] Checking skills for Gemini Code Assist in /home/anurag07raj/.gemini/skills. Force=false
+[2026-10-12T14:40:52.167Z] No previous manifest found or it was invalid.
+[2026-10-12T14:40:52.168Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills
+[2026-10-12T14:40:52.172Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/accidental-data-loss-prevention
+[2026-10-12T14:40:52.172Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/bigquery-data-transfer-service
+[2026-10-12T14:40:52.172Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/bigquery-sql
+[2026-10-12T14:40:52.172Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/building-data-apps
+[2026-10-12T14:40:52.172Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/data-autocleaning
+[2026-10-12T14:40:52.172Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/dataform-bigquery
+[2026-10-12T14:40:52.172Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/dbt-bigquery
+[2026-10-12T14:40:52.172Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/discovering-gcp-data-assets
+[2026-10-12T14:40:52.173Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/enforcing-resource-attribution
+[2026-10-12T14:40:52.173Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/gcp-data-pipelines
+[2026-10-12T14:40:52.173Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/gcp-dataflow
+[2026-10-12T14:40:52.173Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/gcp-pipeline-orchestration
+[2026-10-12T14:40:52.173Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/gcp-pipeline-resource-provisioning
+[2026-10-12T14:40:52.173Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/gcp-spark
+[2026-10-12T14:40:52.173Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/gcp-spark-troubleshooting
+[2026-10-12T14:40:52.173Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/google-cloud-auth-verification
+[2026-10-12T14:40:52.173Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/managing-python-dependencies
+[2026-10-12T14:40:52.174Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/ml-best-practices
+[2026-10-12T14:40:52.174Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/notebook-guidance
+[2026-10-12T14:40:52.174Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/schema-mapping
+[2026-10-12T14:40:52.174Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/skill-repair
+[2026-10-12T14:40:52.183Z] Copied skill dataform-bigquery to /home/anurag07raj/.gemini/skills/dataform-bigquery
+[2026-10-12T14:40:52.184Z] Copied skill dbt-bigquery to /home/anurag07raj/.gemini/skills/dbt-bigquery
+[2026-10-12T14:40:52.185Z] Copied skill gcp-data-pipelines to /home/anurag07raj/.gemini/skills/gcp-data-pipelines
+[2026-10-12T14:40:52.185Z] Copied skill enforcing-resource-attribution to /home/anurag07raj/.gemini/skills/enforcing-resource-attribution
+[2026-10-12T14:40:52.185Z] Copied skill google-cloud-auth-verification to /home/anurag07raj/.gemini/skills/google-cloud-auth-verification
+[2026-10-12T14:40:52.186Z] Copied skill managing-python-dependencies to /home/anurag07raj/.gemini/skills/managing-python-dependencies
+[2026-10-12T14:40:52.186Z] Copied skill ml-best-practices to /home/anurag07raj/.gemini/skills/ml-best-practices
+[2026-10-12T14:40:52.187Z] Copied skill notebook-guidance to /home/anurag07raj/.gemini/skills/notebook-guidance
+[2026-10-12T14:40:52.187Z] Copied skill schema-mapping to /home/anurag07raj/.gemini/skills/schema-mapping
+[2026-10-12T14:40:52.187Z] Copied skill skill-repair to /home/anurag07raj/.gemini/skills/skill-repair
+[2026-10-12T14:40:52.188Z] Copied skill bigquery-sql to /home/anurag07raj/.gemini/skills/bigquery-sql
+[2026-10-12T14:40:52.191Z] Copied skill accidental-data-loss-prevention to /home/anurag07raj/.gemini/skills/accidental-data-loss-prevention
+[2026-10-12T14:40:52.192Z] Copied skill bigquery-data-transfer-service to /home/anurag07raj/.gemini/skills/bigquery-data-transfer-service
+[2026-10-12T14:40:52.193Z] Copied skill discovering-gcp-data-assets to /home/anurag07raj/.gemini/skills/discovering-gcp-data-assets
+[2026-10-12T14:40:52.193Z] Copied skill data-autocleaning to /home/anurag07raj/.gemini/skills/data-autocleaning
+[2026-10-12T14:40:52.194Z] Copied skill gcp-pipeline-resource-provisioning to /home/anurag07raj/.gemini/skills/gcp-pipeline-resource-provisioning
+[2026-10-12T14:40:52.196Z] Copied skill gcp-spark to /home/anurag07raj/.gemini/skills/gcp-spark
+[2026-10-12T14:40:52.197Z] Copied skill gcp-pipeline-orchestration to /home/anurag07raj/.gemini/skills/gcp-pipeline-orchestration
+[2026-10-12T14:40:52.198Z] Copied skill gcp-dataflow to /home/anurag07raj/.gemini/skills/gcp-dataflow
+[2026-10-12T14:40:52.199Z] Copied skill gcp-spark-troubleshooting to /home/anurag07raj/.gemini/skills/gcp-spark-troubleshooting
+[2026-10-12T14:40:52.199Z] Copied skill building-data-apps to /home/anurag07raj/.gemini/skills/building-data-apps
+[2026-10-12T14:40:52.199Z] Finished copying skills to /home/anurag07raj/.gemini/skills. Updated 21 skills.
+[2026-10-12T14:40:52.200Z] Installation completed. Manifest updated.
+[2026-10-12T14:40:52.201Z] Syncing telemetry hooks for gemini-code-assist. Telemetry enabled: true
+[2026-10-12T14:40:52.206Z] Hook plugin for gemini-code-assist installed successfully to /home/anurag07raj/.gemini/config/plugins/googlecloudtools.datacloud_telemetry

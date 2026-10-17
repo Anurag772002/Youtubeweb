@@ -1,0 +1,58 @@
+2026-10-16 16:14:06.125 [info] 
+
+
+
+
+2026-10-16 16:14:06.315 [info] [AgentHostChannel] Registered unavailable IPC channel 'agentHostProxy': no --agent-host-bridge-port / --agent-host-bridge-path set.
+2026-10-16 16:14:06.367 [info] Extension host agent started.
+2026-10-16 16:14:10.526 [info] [127.0.0.1][107346f2][ExtensionHostConnection] New connection established.
+2026-10-16 16:14:10.528 [info] [127.0.0.1][3b6914b9][ManagementConnection] New connection established.
+2026-10-16 16:14:12.448 [info] [127.0.0.1][107346f2][ExtensionHostConnection] <1552> Launched Extension Host Process.
+2026-10-16 16:14:13.451 [info] [127.0.0.1][107346f2][ExtensionHostConnection] <1552> [reconnection-grace-time] Extension host: read VSCODE_RECONNECTION_GRACE_TIME=10800000ms (10800s)
+
+2026-10-16 16:14:15.193 [info] [127.0.0.1][3b6914b9][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2026-10-16 16:14:18.201 [info] [127.0.0.1][e5eb2aaf][ManagementConnection] New connection established.
+2026-10-16 16:14:18.285 [info] [127.0.0.1][8a2deff3][ExtensionHostConnection] New connection established.
+2026-10-16 16:14:18.291 [info] [127.0.0.1][8a2deff3][ExtensionHostConnection] <1591> Launched Extension Host Process.
+2026-10-16 16:14:19.018 [info] [127.0.0.1][8a2deff3][ExtensionHostConnection] <1591> [reconnection-grace-time] Extension host: read VSCODE_RECONNECTION_GRACE_TIME=10800000ms (10800s)
+
+2026-10-16 16:19:18.544 [info] [127.0.0.1][107346f2][ExtensionHostConnection] <1552> Extension Host Process exited with code: 0, signal: null.
+2026-10-16 16:21:21.729 [info] [127.0.0.1][e5eb2aaf][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2026-10-16 16:22:37.702 [info] [127.0.0.1][e5eb2aaf][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2026-10-16 16:22:37.703 [info] [127.0.0.1][2efba0ca][ExtensionHostConnection] New connection established.
+2026-10-16 16:22:37.710 [info] [127.0.0.1][2efba0ca][ExtensionHostConnection] <4015> Launched Extension Host Process.
+2026-10-16 16:22:37.711 [info] [127.0.0.1][2513eae5][ManagementConnection] New connection established.
+2026-10-16 16:22:38.276 [info] [127.0.0.1][2efba0ca][ExtensionHostConnection] <4015> [reconnection-grace-time] Extension host: read VSCODE_RECONNECTION_GRACE_TIME=10800000ms (10800s)
+
+2026-10-16 16:23:22.753 [warning] [File Watcher (node.js)] Watcher shutdown because watched path got deleted
+2026-10-16 16:26:11.218 [info] [127.0.0.1][2513eae5][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2026-10-16 16:26:22.522 [info] [127.0.0.1][2513eae5][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2026-10-16 16:26:22.523 [info] [127.0.0.1][0db3e439][ManagementConnection] New connection established.
+2026-10-16 16:26:22.555 [info] [127.0.0.1][336b66e1][ExtensionHostConnection] New connection established.
+2026-10-16 16:26:22.566 [info] [127.0.0.1][336b66e1][ExtensionHostConnection] <5702> Launched Extension Host Process.
+2026-10-16 16:26:23.451 [info] [127.0.0.1][336b66e1][ExtensionHostConnection] <5702> [reconnection-grace-time] Extension host: read VSCODE_RECONNECTION_GRACE_TIME=10800000ms (10800s)
+
+2026-10-16 16:27:26.223 [warning] No ptyHost heartbeat after 6 seconds
+2026-10-16 16:27:26.758 [info] [127.0.0.1][2efba0ca][ExtensionHostConnection] <4015> Extension Host Process exited with code: null, signal: SIGKILL.
+2026-10-16 16:27:28.315 [info] [127.0.0.1][8a2deff3][ExtensionHostConnection] <1591> Extension Host Process exited with code: null, signal: SIGKILL.
+2026-10-16 16:27:56.261 [info] [127.0.0.1][e5eb2aaf][ManagementConnection] The reconnection short grace time of 5m has expired, so the connection will be disposed.
+2026-10-16 16:31:41.205 [info] [127.0.0.1][2513eae5][ManagementConnection] The reconnection short grace time of 5m has expired, so the connection will be disposed.
+2026-10-16 16:36:38.553 [info] [127.0.0.1][0db3e439][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2026-10-16 16:38:26.116 [info] [127.0.0.1][0db3e439][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2026-10-16 16:38:26.119 [info] [127.0.0.1][75432f11][ManagementConnection] New connection established.
+2026-10-16 16:38:26.186 [info] [127.0.0.1][cfd51a81][ExtensionHostConnection] New connection established.
+2026-10-16 16:38:26.197 [info] [127.0.0.1][cfd51a81][ExtensionHostConnection] <9377> Launched Extension Host Process.
+2026-10-16 16:38:27.517 [info] [127.0.0.1][cfd51a81][ExtensionHostConnection] <9377> [reconnection-grace-time] Extension host: read VSCODE_RECONNECTION_GRACE_TIME=10800000ms (10800s)
+
+2026-10-16 16:43:26.647 [info] [127.0.0.1][0db3e439][ManagementConnection] The reconnection short grace time of 5m has expired, so the connection will be disposed.
+2026-10-16 16:43:26.872 [info] [127.0.0.1][336b66e1][ExtensionHostConnection] <5702> Extension Host Process exited with code: 0, signal: null.
+2026-10-16 16:50:44.303 [info] [127.0.0.1][75432f11][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2026-10-16 17:04:45.767 [info] [127.0.0.1][75432f11][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2026-10-16 17:04:45.769 [info] [127.0.0.1][6a82c096][ManagementConnection] New connection established.
+2026-10-16 17:04:45.927 [info] [127.0.0.1][e5f4b83d][ExtensionHostConnection] New connection established.
+2026-10-16 17:04:45.938 [info] [127.0.0.1][e5f4b83d][ExtensionHostConnection] <11337> Launched Extension Host Process.
+2026-10-16 17:04:46.997 [info] [127.0.0.1][e5f4b83d][ExtensionHostConnection] <11337> [reconnection-grace-time] Extension host: read VSCODE_RECONNECTION_GRACE_TIME=10800000ms (10800s)
+
+2026-10-16 17:09:46.255 [info] [127.0.0.1][75432f11][ManagementConnection] The reconnection short grace time of 5m has expired, so the connection will be disposed.
+2026-10-16 17:09:46.631 [info] [127.0.0.1][cfd51a81][ExtensionHostConnection] <9377> Extension Host Process exited with code: 0, signal: null.
+2026-10-16 17:10:53.118 [info] [127.0.0.1][6a82c096][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...

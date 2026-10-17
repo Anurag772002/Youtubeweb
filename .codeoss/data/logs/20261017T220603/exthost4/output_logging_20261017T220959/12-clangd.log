@@ -1,0 +1,33 @@
+I[22:10:26.415] Ubuntu clangd version 14.0.6
+I[22:10:26.415] Features: linux+grpc
+I[22:10:26.415] PID: 3462
+I[22:10:26.416] Working directory: /home/anurag07raj
+I[22:10:26.416] argv[0]: /usr/bin/clangd
+I[22:10:26.420] Starting LSP over stdin/stdout
+I[22:10:26.423] <-- initialize(0)
+I[22:10:26.440] --> reply:initialize(0) 16 ms
+I[22:10:26.520] <-- initialized
+I[22:10:26.534] <-- textDocument/didOpen
+I[22:10:26.544] Failed to find compilation database for /home/anurag07raj/JS/main.cpp
+I[22:10:26.544] ASTWorker building file /home/anurag07raj/JS/main.cpp version 1 with command clangd fallback
+[/home/anurag07raj/JS]
+/usr/bin/clang -resource-dir=/usr/lib/llvm-14/lib/clang/14.0.6 -- /home/anurag07raj/JS/main.cpp
+I[22:10:26.592] --> textDocument/clangd.fileStatus
+I[22:10:26.644] --> workspace/semanticTokens/refresh(0)
+I[22:10:26.647] <-- textDocument/documentSymbol(1)
+I[22:10:26.647] <-- textDocument/documentLink(2)
+I[22:10:26.647] <-- clangd/inlayHints(3)
+I[22:10:26.652] <-- reply(0)
+I[22:10:26.699] --> textDocument/publishDiagnostics
+I[22:10:26.700] --> reply:textDocument/documentSymbol(1) 52 ms
+I[22:10:26.700] --> reply:textDocument/documentLink(2) 52 ms
+I[22:10:26.701] --> reply:clangd/inlayHints(3) 53 ms
+I[22:10:26.701] --> textDocument/clangd.fileStatus
+I[22:10:26.745] <-- textDocument/semanticTokens/full(4)
+I[22:10:26.746] --> reply:textDocument/semanticTokens/full(4) 0 ms
+I[22:10:26.746] --> textDocument/clangd.fileStatus
+I[22:10:26.930] <-- textDocument/documentSymbol(5)
+I[22:10:26.930] --> reply:textDocument/documentSymbol(5) 0 ms
+I[22:10:26.930] --> textDocument/clangd.fileStatus
+I[22:10:29.764] <-- textDocument/didClose
+I[22:10:29.764] --> textDocument/publishDiagnostics

@@ -1,0 +1,28 @@
+2026-10-14 16:52:56.515 [info] Extension host with pid 3868 started
+2026-10-14 16:52:56.515 [error] Error: EEXIST: file already exists, open '/home/anurag07raj/.codeoss/data/User/workspaceStorage/3c39e684/vscode.lock'
+2026-10-14 16:52:56.516 [info] Lock '/home/anurag07raj/.codeoss/data/User/workspaceStorage/3c39e684/vscode.lock': Could not acquire lock, checking if the file is stale.
+2026-10-14 16:52:56.517 [info] Lock '/home/anurag07raj/.codeoss/data/User/workspaceStorage/3c39e684/vscode.lock': The lock does not look stale, elapsed: 429 ms, giving up.
+2026-10-14 16:52:56.530 [info] Lock '/home/anurag07raj/.codeoss/data/User/workspaceStorage/3c39e684-1/vscode.lock': Lock acquired.
+2026-10-14 16:52:57.326 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-10-14 16:52:57.328 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-10-14 16:52:57.329 [info] ExtensionService#_doActivateExtension vscode.html-language-features, startup: false, activationEvent: 'onLanguage:html'
+2026-10-14 16:52:58.331 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-10-14 16:52:58.526 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-10-14 16:52:58.527 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-10-14 16:52:59.837 [info] Eager extensions activated
+2026-10-14 16:52:59.837 [info] ExtensionService#_doActivateExtension EditorConfig.EditorConfig, startup: false, activationEvent: 'onStartupFinished'
+2026-10-14 16:52:59.842 [info] ExtensionService#_doActivateExtension google.cloud-developer-environments-auth, startup: false, activationEvent: 'onStartupFinished'
+2026-10-14 16:52:59.842 [info] ExtensionService#_doActivateExtension google.cloud-shell, startup: false, activationEvent: 'onStartupFinished'
+2026-10-14 16:52:59.843 [info] ExtensionService#_doActivateExtension google.geminicodeassist, startup: false, activationEvent: 'onStartupFinished', root cause: googlecloudtools.cloudcode
+2026-10-14 16:52:59.843 [info] ExtensionService#_doActivateExtension ms-toolsai.jupyter, startup: false, activationEvent: 'onStartupFinished', root cause: googlecloudtools.cloudcode
+2026-10-14 16:52:59.848 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-10-14 16:52:59.848 [info] ExtensionService#_doActivateExtension google.gemini-cli-vscode-ide-companion, startup: false, activationEvent: 'onStartupFinished'
+2026-10-14 16:52:59.849 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-10-14 16:52:59.849 [info] ExtensionService#_doActivateExtension formulahendry.code-runner, startup: false, activationEvent: 'onStartupFinished'
+2026-10-14 16:53:03.242 [info] ExtensionService#_doActivateExtension ms-python.python, startup: false, activationEvent: 'api', root cause: ms-toolsai.jupyter
+2026-10-14 16:53:03.794 [info] ExtensionService#_doActivateExtension googlecloudtools.datacloud, startup: false, activationEvent: 'onStartupFinished', root cause: googlecloudtools.cloudcode
+2026-10-14 16:53:06.929 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-10-14 16:53:06.929 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-10-14 16:53:06.929 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-10-14 16:53:09.453 [info] ExtensionService#_doActivateExtension googlecloudtools.cloudcode, startup: false, activationEvent: 'onStartupFinished'
+2026-10-14 16:53:17.892 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'

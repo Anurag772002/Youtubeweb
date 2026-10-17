@@ -1,0 +1,19 @@
+2026-10-12 14:40:52.457 [info] Starting Environment refresh
+2026-10-12 14:40:52.457 [info] Searching for interpreters in posix paths locator
+2026-10-12 14:40:52.467 [info] Searching for pyenv environments
+2026-10-12 14:40:52.467 [info] Searching for conda environments
+2026-10-12 14:40:52.467 [info] Searching for global virtual environments
+2026-10-12 14:40:52.467 [info] Searching for custom virtual environments
+2026-10-12 14:40:52.509 [info] Skipping ActivatedEnv Detection:  process.env.VSCODE_CLI !== '1'
+2026-10-12 14:40:52.509 [info] Skipping ActivatedEnv Detection:  process.env.VSCODE_CLI !== '1'
+2026-10-12 14:40:52.511 [info] pyenv is not installed
+2026-10-12 14:40:52.511 [info] Finished searching for pyenv environments: 53 milliseconds
+2026-10-12 14:40:52.512 [info] Finished searching for custom virtual envs: 53 milliseconds
+2026-10-12 14:40:52.522 [info] > conda info --json
+2026-10-12 14:40:52.529 [info] Finished searching for global virtual envs: 70 milliseconds
+2026-10-12 14:40:52.541 [info] Found: /bin/python --> /bin/python3.12
+2026-10-12 14:40:52.542 [info] Found: /bin/python3 --> /bin/python3.12
+2026-10-12 14:40:52.542 [info] Found: /bin/python3.12 --> /bin/python3.12
+2026-10-12 14:40:52.553 [info] Found: /usr/bin/python --> /usr/bin/python3.12
+2026-10-12 14:40:52.553 [info] Found: /usr/bin/python3 --> /usr/bin/python3.12
+2026-10-12 14:40:52.553 [info] Found: /usr/bin/python3.12 --> /usr/bin/python3.12

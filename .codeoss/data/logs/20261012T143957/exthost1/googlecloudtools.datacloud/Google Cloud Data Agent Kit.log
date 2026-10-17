@@ -1,0 +1,119 @@
+2026-10-12 14:40:51.763 [info] [OnboardingStatus] Updating context key 'gDataCloud.alreadyOnboarded' to false
+2026-10-12 14:40:51.763 [info] Getting gcloud config internal...
+2026-10-12 14:40:51.763 [info] Checking for gcloud binary path...
+2026-10-12 14:40:51.763 [info] Executing: which gcloud
+2026-10-12 14:40:51.763 [info] Getting gcloud config internal...
+2026-10-12 14:40:51.763 [info] Checking for gcloud binary path...
+2026-10-12 14:40:51.763 [info] Executing: which gcloud
+2026-10-12 14:40:51.763 [info] Activating bigquery
+2026-10-12 14:40:51.763 [info] ConversationalAnalyticsPlugin activated
+2026-10-12 14:40:51.763 [info] ConversationalAnalyticsPlugin: activate finished
+2026-10-12 14:40:51.763 [info] Activating Databases
+2026-10-12 14:40:51.763 [info] Activating Catalog Feature
+2026-10-12 14:40:51.763 [info] Registering Dataplex Project adapter unconditionally.
+2026-10-12 14:40:51.763 [info] Bigtable adapters registered.
+2026-10-12 14:40:51.763 [info] Activating dataplex universal catalog
+2026-10-12 14:40:51.763 [info] Activating dataproc
+2026-10-12 14:40:51.763 [info] Activating spark resource tree
+2026-10-12 14:40:51.763 [info] SparkMonitorPlugin: Activating...
+2026-10-12 14:40:51.763 [info] SparkMonitorPlugin: State change - experiment: true, setting: true, overall: true
+2026-10-12 14:40:51.763 [info] [2026-10-12T14:40:46.012Z] appName: Code OSS for Cloud Shell, ideType: 6
+2026-10-12 14:40:51.763 [info] [2026-10-12T14:40:46.012Z] Profile antigravity-ide is NOT active
+2026-10-12 14:40:51.763 [info] [2026-10-12T14:40:46.012Z] Profile antigravity is NOT active
+2026-10-12 14:40:51.763 [info] [2026-10-12T14:40:46.012Z] Profile jetski is NOT active
+2026-10-12 14:40:51.763 [info] [2026-10-12T14:40:46.012Z] Profile cursor is NOT active
+2026-10-12 14:40:51.763 [info] [2026-10-12T14:40:46.012Z] Profile copilot is NOT active
+2026-10-12 14:40:51.763 [info] [2026-10-12T14:40:46.013Z] Profile gemini-code-assist is active
+2026-10-12 14:40:51.763 [info] [2026-10-12T14:40:46.013Z] appName: Code OSS for Cloud Shell, ideType: 6
+2026-10-12 14:40:51.763 [info] [2026-10-12T14:40:46.013Z] Profile antigravity-ide is NOT active
+2026-10-12 14:40:51.763 [info] [2026-10-12T14:40:46.013Z] Profile antigravity is NOT active
+2026-10-12 14:40:51.763 [info] [2026-10-12T14:40:46.013Z] Profile jetski is NOT active
+2026-10-12 14:40:51.763 [info] [2026-10-12T14:40:46.013Z] Profile cursor is NOT active
+2026-10-12 14:40:51.763 [info] [2026-10-12T14:40:46.013Z] Profile copilot is NOT active
+2026-10-12 14:40:51.763 [info] [2026-10-12T14:40:46.013Z] Profile gemini-code-assist is active
+2026-10-12 14:40:51.763 [info] [2026-10-12T14:40:46.013Z] Activating Agent Skill Installer
+2026-10-12 14:40:51.763 [info] [2026-10-12T14:40:46.025Z] appName: Code OSS for Cloud Shell, ideType: 6
+2026-10-12 14:40:51.763 [info] [2026-10-12T14:40:46.025Z] Profile antigravity-ide is NOT active
+2026-10-12 14:40:51.763 [info] [2026-10-12T14:40:46.025Z] Profile antigravity is NOT active
+2026-10-12 14:40:51.763 [info] [2026-10-12T14:40:46.025Z] Profile jetski is NOT active
+2026-10-12 14:40:51.763 [info] [2026-10-12T14:40:46.025Z] Profile cursor is NOT active
+2026-10-12 14:40:51.763 [info] [2026-10-12T14:40:46.025Z] Profile copilot is NOT active
+2026-10-12 14:40:51.763 [info] [2026-10-12T14:40:46.025Z] Profile gemini-code-assist is active
+2026-10-12 14:40:51.763 [info] [2026-10-12T14:40:46.025Z] appName: Code OSS for Cloud Shell, ideType: 6
+2026-10-12 14:40:51.763 [info] [2026-10-12T14:40:46.025Z] Profile antigravity-ide is NOT active
+2026-10-12 14:40:51.763 [info] [2026-10-12T14:40:46.025Z] Profile antigravity is NOT active
+2026-10-12 14:40:51.763 [info] [2026-10-12T14:40:46.025Z] Profile jetski is NOT active
+2026-10-12 14:40:51.763 [info] [2026-10-12T14:40:46.025Z] Profile cursor is NOT active
+2026-10-12 14:40:51.763 [info] [2026-10-12T14:40:46.025Z] Profile copilot is NOT active
+2026-10-12 14:40:51.763 [info] [2026-10-12T14:40:46.025Z] Profile gemini-code-assist is active
+2026-10-12 14:40:51.763 [info] [OnboardingPlugin] Cloud Code extension or Cloud Shell/Workstations detected. Skipping automatic onboarding.
+2026-10-12 14:40:51.763 [info] Executing: gcloud config config-helper --format json
+2026-10-12 14:40:51.763 [info] Executing: gcloud config config-helper --format json
+2026-10-12 14:40:51.763 [info] MCP config plugin: MCP config key: mcpServers
+2026-10-12 14:40:51.763 [info] [MCP Registry] Listening on socket: /tmp/datacloud-mcp-notebooks-codeossforcloudshell.sock
+2026-10-12 14:40:51.763 [info] [MCP Registry] Server 'notebooks' listening on IPC socket: /tmp/datacloud-mcp-notebooks-codeossforcloudshell.sock
+2026-10-12 14:40:51.763 [info] [MCP Registry] Listening on socket: /tmp/datacloud-mcp-visualization-codeossforcloudshell.sock
+2026-10-12 14:40:51.763 [info] [MCP Registry] Server 'visualization' listening on IPC socket: /tmp/datacloud-mcp-visualization-codeossforcloudshell.sock
+2026-10-12 14:40:51.763 [info] [MCP Registry] Listening on socket: /tmp/datacloud-mcp-dataAgentKit-codeossforcloudshell.sock
+2026-10-12 14:40:51.763 [info] [MCP Registry] Server 'dataAgentKit' listening on IPC socket: /tmp/datacloud-mcp-dataAgentKit-codeossforcloudshell.sock
+2026-10-12 14:40:51.763 [info] Installed static notebooks and visualization MCP servers configuration in /home/anurag07raj/.gemini/settings.json
+2026-10-12 14:40:51.763 [info] MCP config plugin: ideType: 6
+2026-10-12 14:40:51.763 [info] MCP config plugin: MCP config key: mcpServers
+2026-10-12 14:40:51.949 [info] SparkMonitorPlugin: Wrote filter config file with value: true
+2026-10-12 14:40:52.167 [info] [2026-10-12T14:40:52.166Z] Checking skills for Gemini Code Assist in /home/anurag07raj/.gemini/skills. Force=false
+2026-10-12 14:40:52.167 [info] [2026-10-12T14:40:52.167Z] No previous manifest found or it was invalid.
+2026-10-12 14:40:52.168 [info] [2026-10-12T14:40:52.168Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills
+2026-10-12 14:40:52.172 [info] [2026-10-12T14:40:52.172Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/accidental-data-loss-prevention
+2026-10-12 14:40:52.172 [info] [2026-10-12T14:40:52.172Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/bigquery-data-transfer-service
+2026-10-12 14:40:52.172 [info] [2026-10-12T14:40:52.172Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/bigquery-sql
+2026-10-12 14:40:52.172 [info] [2026-10-12T14:40:52.172Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/building-data-apps
+2026-10-12 14:40:52.172 [info] [2026-10-12T14:40:52.172Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/data-autocleaning
+2026-10-12 14:40:52.172 [info] [2026-10-12T14:40:52.172Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/dataform-bigquery
+2026-10-12 14:40:52.172 [info] [2026-10-12T14:40:52.172Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/dbt-bigquery
+2026-10-12 14:40:52.172 [info] [2026-10-12T14:40:52.172Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/discovering-gcp-data-assets
+2026-10-12 14:40:52.173 [info] [2026-10-12T14:40:52.173Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/enforcing-resource-attribution
+2026-10-12 14:40:52.173 [info] [2026-10-12T14:40:52.173Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/gcp-data-pipelines
+2026-10-12 14:40:52.173 [info] [2026-10-12T14:40:52.173Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/gcp-dataflow
+2026-10-12 14:40:52.173 [info] [2026-10-12T14:40:52.173Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/gcp-pipeline-orchestration
+2026-10-12 14:40:52.173 [info] [2026-10-12T14:40:52.173Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/gcp-pipeline-resource-provisioning
+2026-10-12 14:40:52.173 [info] [2026-10-12T14:40:52.173Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/gcp-spark
+2026-10-12 14:40:52.173 [info] [2026-10-12T14:40:52.173Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/gcp-spark-troubleshooting
+2026-10-12 14:40:52.173 [info] [2026-10-12T14:40:52.173Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/google-cloud-auth-verification
+2026-10-12 14:40:52.173 [info] [2026-10-12T14:40:52.173Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/managing-python-dependencies
+2026-10-12 14:40:52.174 [info] [2026-10-12T14:40:52.174Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/ml-best-practices
+2026-10-12 14:40:52.174 [info] [2026-10-12T14:40:52.174Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/notebook-guidance
+2026-10-12 14:40:52.174 [info] [2026-10-12T14:40:52.174Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/schema-mapping
+2026-10-12 14:40:52.174 [info] [2026-10-12T14:40:52.174Z] Ensured destination directory exists: /home/anurag07raj/.gemini/skills/skill-repair
+2026-10-12 14:40:52.184 [info] [2026-10-12T14:40:52.183Z] Copied skill dataform-bigquery to /home/anurag07raj/.gemini/skills/dataform-bigquery
+2026-10-12 14:40:52.184 [info] [2026-10-12T14:40:52.184Z] Copied skill dbt-bigquery to /home/anurag07raj/.gemini/skills/dbt-bigquery
+2026-10-12 14:40:52.185 [info] [2026-10-12T14:40:52.185Z] Copied skill gcp-data-pipelines to /home/anurag07raj/.gemini/skills/gcp-data-pipelines
+2026-10-12 14:40:52.185 [info] [2026-10-12T14:40:52.185Z] Copied skill enforcing-resource-attribution to /home/anurag07raj/.gemini/skills/enforcing-resource-attribution
+2026-10-12 14:40:52.186 [info] [2026-10-12T14:40:52.185Z] Copied skill google-cloud-auth-verification to /home/anurag07raj/.gemini/skills/google-cloud-auth-verification
+2026-10-12 14:40:52.186 [info] [2026-10-12T14:40:52.186Z] Copied skill managing-python-dependencies to /home/anurag07raj/.gemini/skills/managing-python-dependencies
+2026-10-12 14:40:52.186 [info] [2026-10-12T14:40:52.186Z] Copied skill ml-best-practices to /home/anurag07raj/.gemini/skills/ml-best-practices
+2026-10-12 14:40:52.187 [info] [2026-10-12T14:40:52.187Z] Copied skill notebook-guidance to /home/anurag07raj/.gemini/skills/notebook-guidance
+2026-10-12 14:40:52.187 [info] [2026-10-12T14:40:52.187Z] Copied skill schema-mapping to /home/anurag07raj/.gemini/skills/schema-mapping
+2026-10-12 14:40:52.187 [info] [2026-10-12T14:40:52.187Z] Copied skill skill-repair to /home/anurag07raj/.gemini/skills/skill-repair
+2026-10-12 14:40:52.188 [info] [2026-10-12T14:40:52.188Z] Copied skill bigquery-sql to /home/anurag07raj/.gemini/skills/bigquery-sql
+2026-10-12 14:40:52.191 [info] [2026-10-12T14:40:52.191Z] Copied skill accidental-data-loss-prevention to /home/anurag07raj/.gemini/skills/accidental-data-loss-prevention
+2026-10-12 14:40:52.192 [info] [2026-10-12T14:40:52.192Z] Copied skill bigquery-data-transfer-service to /home/anurag07raj/.gemini/skills/bigquery-data-transfer-service
+2026-10-12 14:40:52.193 [info] [2026-10-12T14:40:52.193Z] Copied skill discovering-gcp-data-assets to /home/anurag07raj/.gemini/skills/discovering-gcp-data-assets
+2026-10-12 14:40:52.193 [info] [2026-10-12T14:40:52.193Z] Copied skill data-autocleaning to /home/anurag07raj/.gemini/skills/data-autocleaning
+2026-10-12 14:40:52.194 [info] [2026-10-12T14:40:52.194Z] Copied skill gcp-pipeline-resource-provisioning to /home/anurag07raj/.gemini/skills/gcp-pipeline-resource-provisioning
+2026-10-12 14:40:52.196 [info] [2026-10-12T14:40:52.196Z] Copied skill gcp-spark to /home/anurag07raj/.gemini/skills/gcp-spark
+2026-10-12 14:40:52.197 [info] [2026-10-12T14:40:52.197Z] Copied skill gcp-pipeline-orchestration to /home/anurag07raj/.gemini/skills/gcp-pipeline-orchestration
+2026-10-12 14:40:52.198 [info] [2026-10-12T14:40:52.198Z] Copied skill gcp-dataflow to /home/anurag07raj/.gemini/skills/gcp-dataflow
+2026-10-12 14:40:52.199 [info] [2026-10-12T14:40:52.199Z] Copied skill gcp-spark-troubleshooting to /home/anurag07raj/.gemini/skills/gcp-spark-troubleshooting
+2026-10-12 14:40:52.199 [info] [2026-10-12T14:40:52.199Z] Copied skill building-data-apps to /home/anurag07raj/.gemini/skills/building-data-apps
+2026-10-12 14:40:52.199 [info] [2026-10-12T14:40:52.199Z] Finished copying skills to /home/anurag07raj/.gemini/skills. Updated 21 skills.
+2026-10-12 14:40:52.200 [info] [2026-10-12T14:40:52.200Z] Installation completed. Manifest updated.
+2026-10-12 14:40:52.201 [info] [2026-10-12T14:40:52.201Z] Syncing telemetry hooks for gemini-code-assist. Telemetry enabled: true
+2026-10-12 14:40:52.206 [info] [2026-10-12T14:40:52.206Z] Hook plugin for gemini-code-assist installed successfully to /home/anurag07raj/.gemini/config/plugins/googlecloudtools.datacloud_telemetry
+2026-10-12 14:40:56.858 [info] Deactivating bigquery
+2026-10-12 14:40:56.859 [info] Deactivating GCS
+2026-10-12 14:40:56.859 [info] Deactivating Databases
+2026-10-12 14:40:56.859 [info] Deactivating Catalog Feature
+2026-10-12 14:40:56.859 [info] Deactivating dataproc
+2026-10-12 14:40:56.859 [info] SparkMonitorPlugin: Deactivating...
+2026-10-12 14:40:56.859 [info] Deactivating settings
+2026-10-12 14:40:57.039 [error] Failed to flush activation metrics Canceled

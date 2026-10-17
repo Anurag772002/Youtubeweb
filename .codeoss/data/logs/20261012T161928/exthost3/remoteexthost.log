@@ -1,0 +1,49 @@
+2026-10-12 16:34:10.443 [info] Extension host with pid 2901 started
+2026-10-12 16:34:10.443 [error] Error: EEXIST: file already exists, open '/home/anurag07raj/.codeoss/data/User/workspaceStorage/3c39e684/vscode.lock'
+2026-10-12 16:34:10.444 [info] Lock '/home/anurag07raj/.codeoss/data/User/workspaceStorage/3c39e684/vscode.lock': Could not acquire lock, checking if the file is stale.
+2026-10-12 16:34:10.447 [info] Lock '/home/anurag07raj/.codeoss/data/User/workspaceStorage/3c39e684/vscode.lock': The lock does not look stale, elapsed: 851 ms, giving up.
+2026-10-12 16:34:10.469 [info] Lock '/home/anurag07raj/.codeoss/data/User/workspaceStorage/3c39e684-1/vscode.lock': Lock acquired.
+2026-10-12 16:34:11.306 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-10-12 16:34:11.308 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-10-12 16:34:11.309 [info] ExtensionService#_doActivateExtension google.geminicodeassist, startup: false, activationEvent: 'onLanguage:Log', root cause: googlecloudtools.cloudcode
+2026-10-12 16:34:11.310 [info] ExtensionService#_doActivateExtension ms-toolsai.jupyter, startup: false, activationEvent: 'onLanguage:Log', root cause: googlecloudtools.cloudcode
+2026-10-12 16:34:11.310 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:javascript'
+2026-10-12 16:34:12.752 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-10-12 16:34:13.579 [info] ExtensionService#_doActivateExtension ms-python.python, startup: false, activationEvent: 'api', root cause: ms-toolsai.jupyter
+2026-10-12 16:34:15.873 [info] ExtensionService#_doActivateExtension googlecloudtools.datacloud, startup: false, activationEvent: 'onLanguage:Log', root cause: googlecloudtools.cloudcode
+2026-10-12 16:34:22.371 [info] Not activating extension 'ms-python.python': Timed out while searching for 'workspaceContains' pattern **/pylock.*.toml
+2026-10-12 16:34:22.371 [info] Not activating extension 'redhat.java': Timed out while searching for 'workspaceContains' pattern */pom.xml,*/build.gradle,*/settings.gradle,*/build.gradle.kts,*/settings.gradle.kts,*/.classpath
+2026-10-12 16:34:22.372 [info] Not activating extension 'vscjava.vscode-java-dependency': Timed out while searching for 'workspaceContains' pattern */pom.xml,*/build.gradle,*/settings.gradle,*/build.gradle.kts,*/settings.gradle.kts,*/.classpath
+2026-10-12 16:34:22.372 [info] Not activating extension 'vscjava.vscode-java-test': Timed out while searching for 'workspaceContains' pattern */pom.xml,*/build.gradle,*/settings.gradle,*/build.gradle.kts,*/settings.gradle.kts,*/.classpath
+2026-10-12 16:34:22.372 [info] Not activating extension 'vscjava.vscode-maven': Timed out while searching for 'workspaceContains' pattern **/pom.xml
+2026-10-12 16:34:22.417 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-10-12 16:34:22.418 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-10-12 16:34:22.873 [info] ExtensionService#_doActivateExtension EditorConfig.EditorConfig, startup: false, activationEvent: 'onStartupFinished'
+2026-10-12 16:34:22.874 [info] ExtensionService#_doActivateExtension google.cloud-developer-environments-auth, startup: false, activationEvent: 'onStartupFinished'
+2026-10-12 16:34:22.875 [info] ExtensionService#_doActivateExtension google.cloud-shell, startup: false, activationEvent: 'onStartupFinished'
+2026-10-12 16:34:22.875 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-10-12 16:34:22.876 [info] ExtensionService#_doActivateExtension google.gemini-cli-vscode-ide-companion, startup: false, activationEvent: 'onStartupFinished'
+2026-10-12 16:34:22.876 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-10-12 16:34:22.877 [info] ExtensionService#_doActivateExtension formulahendry.code-runner, startup: false, activationEvent: 'onStartupFinished'
+2026-10-12 16:34:23.842 [info] Eager extensions activated
+2026-10-12 16:42:25.396 [info] Extension host terminating: renderer disconnected for too long (2)
+2026-10-12 16:42:25.404 [info] Lock '/home/anurag07raj/.codeoss/data/User/workspaceStorage/3c39e684-1/vscode.lock': Marking the lockfile as scheduled to be released in 6000 ms.
+2026-10-12 16:42:25.467 [warning] ExtHostTextEditorOptions 'setOptions' failed:'
+2026-10-12 16:42:25.468 [warning] Canceled
+2026-10-12 16:42:25.485 [error] Unable to refresh tree view dataplex-universal-catalog-tree: Canceled
+2026-10-12 16:42:25.542 [info] ExtensionService#_doActivateExtension googlecloudtools.cloudcode, startup: false, activationEvent: 'onLanguage:Log'
+2026-10-12 16:42:29.984 [error] Activating extension ms-python.python failed due to an error:
+2026-10-12 16:42:29.984 [error] Canceled (FileSystemError): Canceled
+	at sn.e (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/workbench/api/node/extensionHostProcess.js:117:18913)
+	at Object.copy (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/workbench/api/node/extensionHostProcess.js:117:17404)
+	at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+	at async p (/google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/out/client/extension.js:2:922863)
+	at async t.registerPythonStartup (/google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/out/client/extension.js:2:923463)
+	at async /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/out/client/extension.js:2:481481
+	at async t.activateComponents (/google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/out/client/extension.js:2:480242)
+	at async /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/out/client/extension.js:2:2731076
+	at async e (/google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/out/client/extension.js:2:2730532)
+	at async OS.n (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/workbench/api/node/extensionHostProcess.js:117:13433)
+	at async OS.m (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/workbench/api/node/extensionHostProcess.js:117:13396)
+	at async OS.l (file:///google/devshell/editor/code-oss-for-cloud-shell/out/vs/workbench/api/node/extensionHostProcess.js:117:12852)
+2026-10-12 16:42:30.019 [info] Extension host with pid 2901 exiting with code 0

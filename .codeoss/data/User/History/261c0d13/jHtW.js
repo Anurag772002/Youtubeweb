@@ -1,0 +1,43 @@
+/*
+JS is programming Language
+JS is Intrepreted language
+Compiled Lang
+line1
+line2
+line3 
+Intrepreted Language
+line1
+line2
+filename.js
+Node is runtime 
+Runtime is software
+
+Hybrid  
+ Ryan Dhal
+ Runtime he wil the capa OS ,networking timer readfile
+
+ Node Js has Component 
+ V8 Engine => is a C++ Code inside that logic has been written that how to execute
+ JS Program
+ Libuv
+ Parser Interpretor and Compiler
+ node filename.js
+ JS is a also Functional Programming Language
+   return a function 
+   Call a Fucntion
+    
+*/
+
+// let name = "AJ"
+// console.log(name);
+
+// [let, name, "AJ", console]
+
+// let 
+// name 
+// AJ    console
+
+// token->AST->Crankshaft
+// token->AST->Ignition->Turbofan => JIT   
+
+

@@ -1,0 +1,18 @@
+2026-10-12 14:45:34.838 [warning] Dir "/home/anurag07raj/.pixi/envs" is not watchable (directory does not exist)
+2026-10-12 14:45:41.270 [info] Starting Environment refresh
+2026-10-12 14:45:41.367 [info] Skipping ActivatedEnv Detection:  process.env.VSCODE_CLI !== '1'
+2026-10-12 14:45:41.393 [info] > hatch env show --json
+2026-10-12 14:45:41.393 [info] cwd: .
+2026-10-12 14:45:41.433 [info] > conda info --json
+2026-10-12 14:45:41.437 [info] Python interpreter path: /bin/python
+2026-10-12 14:45:41.500 [info] > /bin/python -I /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/get_output_via_markers.py /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/interpreterInfo.py
+2026-10-12 14:45:41.501 [info] Environments refresh paths discovered: 234 milliseconds
+2026-10-12 14:45:41.576 [info] Environments refresh finished (event): 309 milliseconds
+2026-10-12 14:45:41.582 [info] Environment refresh took 316 milliseconds
+2026-10-12 14:45:42.003 [info] Starting Environment refresh
+2026-10-12 14:45:42.049 [info] Environments refresh finished (event): 46 milliseconds
+2026-10-12 14:45:42.049 [info] Environments refresh paths discovered: 46 milliseconds
+2026-10-12 14:45:42.052 [info] Environment refresh took 49 milliseconds
+2026-10-12 14:45:42.064 [info] > pyenv which python
+2026-10-12 14:45:42.065 [info] cwd: .
+2026-10-12 14:45:46.140 [info] Starting Jedi language server for anurag07raj.

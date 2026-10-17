@@ -1,0 +1,95 @@
+/*
+JS is programming Language
+JS is Intrepreted language
+Compiled Lang
+line1
+line2
+line3 
+Intrepreted Language
+line1
+line2
+filename.js
+Node is runtime 
+Runtime is software
+
+Hybrid  
+ Ryan Dhal
+ Runtime he wil the capa OS ,networking timer readfile
+
+ Node Js has Component 
+ V8 Engine => is a C++ Code inside that logic has been written that how to execute
+ JS Program
+ Libuv
+ Parser Interpretor and Compiler
+ node filename.js
+ JS is a also Functional Programming Language
+   return a function 
+   Call a Fucntion
+   Pass  Function as an Argument
+   Declare a Function
+   Prototype Based Language
+   Single Threaded Lang
+   Node is Hybrid Runtime
+   
+   Client = is a process which is capable of sending the request 
+   Server = is a process which is capable of recieving the request and respond to it
+   Apache => For every request apache will create a process
+   Optimization => for every request one thread is created
+   NGINX => event driven archtecture
+
+   I/O Intensive
+   CPU Intesive
+   
+   p1     p2 p3 p4....
+w1 w2 w3
+
+libuv => Multithread single thread 
+   process => 
+   thread =>
+
+*/
+
+/*
+
+dshadsd
+dsadhsjd
+
+dsdyausduis
+
+
+
+
+pid 
+program counter 
+PCB
+Textarea 
+Stack 
+HeapMemory
+
+main process -> p1 p2 p3
+p1 is thread  
+*/
+// let arr = []
+// arr.push()
+
+// let name = "AJ"
+// console.log(name);
+
+// [let, name, "AJ", console]
+
+// let 
+// name 
+// AJ    console
+
+// token->AST->Crankshaft
+// token->AST->Ignition->Turbofan => JIT   
+var 
+
+
+
+let 
+
+const 
+
+
+function scoped 

@@ -1,0 +1,20 @@
+[Running] node "/home/anurag07raj/main.js"
+Promise { <pending> }
+node:internal/process/promises:394
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+[TypeError: fetch failed] {
+  [cause]: Error: getaddrinfo ENOTFOUND api.example.com
+      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:123:26) {
+    errno: -3008,
+    code: 'ENOTFOUND',
+    syscall: 'getaddrinfo',
+    hostname: 'api.example.com'
+  }
+}
+
+Node.js v24.21.0
+
+[Done] exited with code=1 in 0.266 seconds
+

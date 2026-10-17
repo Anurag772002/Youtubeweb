@@ -1,0 +1,524 @@
+I[19:28:16.991] Ubuntu clangd version 14.0.6
+I[19:28:16.991] Features: linux+grpc
+I[19:28:16.991] PID: 13859
+I[19:28:16.991] Working directory: /home/anurag07raj
+I[19:28:16.991] argv[0]: /usr/bin/clangd
+I[19:28:16.994] Starting LSP over stdin/stdout
+I[19:28:16.999] <-- initialize(0)
+I[19:28:17.014] --> reply:initialize(0) 14 ms
+I[19:28:17.018] <-- initialized
+I[19:28:17.032] <-- textDocument/didOpen
+I[19:28:17.064] Failed to find compilation database for /home/anurag07raj/JS/main.cpp
+I[19:28:17.065] ASTWorker building file /home/anurag07raj/JS/main.cpp version 1 with command clangd fallback
+[/home/anurag07raj/JS]
+/usr/bin/clang -resource-dir=/usr/lib/llvm-14/lib/clang/14.0.6 -- /home/anurag07raj/JS/main.cpp
+I[19:28:17.107] --> textDocument/clangd.fileStatus
+I[19:28:17.180] --> workspace/semanticTokens/refresh(0)
+I[19:28:17.180] --> textDocument/clangd.fileStatus
+I[19:28:17.180] --> textDocument/clangd.fileStatus
+I[19:28:17.183] <-- reply(0)
+I[19:28:17.295] --> textDocument/publishDiagnostics
+I[19:28:17.296] --> textDocument/clangd.fileStatus
+I[19:28:17.315] <-- textDocument/documentSymbol(1)
+I[19:28:17.315] <-- textDocument/codeAction(2)
+I[19:28:17.316] --> reply:textDocument/documentSymbol(1) 0 ms
+I[19:28:17.319] <-- textDocument/documentLink(3)
+I[19:28:17.319] <-- clangd/inlayHints(4)
+I[19:28:17.321] --> reply:textDocument/codeAction(2) 5 ms
+I[19:28:17.321] --> reply:textDocument/documentLink(3) 2 ms
+I[19:28:17.322] --> reply:clangd/inlayHints(4) 3 ms
+I[19:28:17.322] --> textDocument/clangd.fileStatus
+I[19:28:17.390] <-- textDocument/semanticTokens/full(5)
+I[19:28:17.390] --> reply:textDocument/semanticTokens/full(5) 0 ms
+I[19:28:17.391] --> textDocument/clangd.fileStatus
+I[19:28:17.588] <-- textDocument/documentSymbol(6)
+I[19:28:17.588] --> reply:textDocument/documentSymbol(6) 0 ms
+I[19:28:17.588] --> textDocument/clangd.fileStatus
+I[19:28:17.665] <-- textDocument/codeAction(7)
+I[19:28:17.665] --> reply:textDocument/codeAction(7) 0 ms
+I[19:28:17.665] --> textDocument/clangd.fileStatus
+I[19:28:19.265] <-- textDocument/documentHighlight(8)
+I[19:28:19.265] --> reply:textDocument/documentHighlight(8) 0 ms
+I[19:28:19.265] --> textDocument/clangd.fileStatus
+I[19:28:19.428] <-- textDocument/documentHighlight(9)
+I[19:28:19.428] --> reply:textDocument/documentHighlight(9) 0 ms
+I[19:28:19.428] --> textDocument/clangd.fileStatus
+I[19:28:19.483] <-- textDocument/codeAction(10)
+I[19:28:19.483] --> reply:textDocument/codeAction(10) 0 ms
+I[19:28:19.483] --> textDocument/clangd.fileStatus
+I[19:28:19.631] <-- textDocument/codeAction(11)
+I[19:28:19.632] --> reply:textDocument/codeAction(11) 0 ms
+I[19:28:19.632] --> textDocument/clangd.fileStatus
+I[19:28:21.418] <-- textDocument/documentHighlight(12)
+I[19:28:21.418] --> reply:textDocument/documentHighlight(12) 0 ms
+I[19:28:21.418] --> textDocument/clangd.fileStatus
+I[19:28:21.639] <-- textDocument/codeAction(13)
+I[19:28:21.640] --> reply:textDocument/codeAction(13) 0 ms
+I[19:28:21.640] --> textDocument/clangd.fileStatus
+I[19:28:21.788] <-- textDocument/codeAction(14)
+I[19:28:21.788] --> reply:textDocument/codeAction(14) 0 ms
+I[19:28:21.789] --> textDocument/clangd.fileStatus
+I[19:28:21.943] <-- textDocument/documentHighlight(15)
+I[19:28:21.944] --> reply:textDocument/documentHighlight(15) 0 ms
+I[19:28:21.944] --> textDocument/clangd.fileStatus
+I[19:28:22.144] <-- textDocument/codeAction(16)
+I[19:28:22.144] --> reply:textDocument/codeAction(16) 0 ms
+I[19:28:22.144] --> textDocument/clangd.fileStatus
+I[19:28:23.454] <-- textDocument/documentHighlight(17)
+I[19:28:23.454] --> reply:textDocument/documentHighlight(17) 0 ms
+I[19:28:23.454] --> textDocument/clangd.fileStatus
+I[19:28:23.509] <-- textDocument/codeAction(18)
+I[19:28:23.509] --> reply:textDocument/codeAction(18) 0 ms
+I[19:28:23.509] --> textDocument/clangd.fileStatus
+I[19:28:23.622] <-- textDocument/documentHighlight(19)
+I[19:28:23.622] --> reply:textDocument/documentHighlight(19) 0 ms
+I[19:28:23.622] --> textDocument/clangd.fileStatus
+I[19:28:23.819] <-- textDocument/codeAction(20)
+I[19:28:23.819] --> reply:textDocument/codeAction(20) 0 ms
+I[19:28:23.819] --> textDocument/clangd.fileStatus
+I[19:28:23.931] <-- textDocument/documentHighlight(21)
+I[19:28:23.931] --> reply:textDocument/documentHighlight(21) 0 ms
+I[19:28:23.931] --> textDocument/clangd.fileStatus
+I[19:28:24.129] <-- textDocument/codeAction(22)
+I[19:28:24.129] --> reply:textDocument/codeAction(22) 0 ms
+I[19:28:24.129] --> textDocument/clangd.fileStatus
+I[19:28:27.019] <-- textDocument/codeAction(23)
+I[19:28:27.020] --> reply:textDocument/codeAction(23) 0 ms
+I[19:28:27.020] --> textDocument/clangd.fileStatus
+I[19:28:27.210] <-- clangd/inlayHints(24)
+I[19:28:27.210] --> reply:clangd/inlayHints(24) 0 ms
+I[19:28:27.210] --> textDocument/clangd.fileStatus
+I[19:28:27.616] <-- textDocument/codeAction(25)
+I[19:28:27.616] --> reply:textDocument/codeAction(25) 0 ms
+I[19:28:27.617] --> textDocument/clangd.fileStatus
+I[19:28:28.281] <-- textDocument/didChange
+I[19:28:28.281] --> textDocument/clangd.fileStatus
+I[19:28:28.391] Failed to find compilation database for /home/anurag07raj/JS/main.cpp
+I[19:28:28.391] ASTWorker building file /home/anurag07raj/JS/main.cpp version 2 with command clangd fallback
+[/home/anurag07raj/JS]
+/usr/bin/clang -resource-dir=/usr/lib/llvm-14/lib/clang/14.0.6 -- /home/anurag07raj/JS/main.cpp
+I[19:28:28.393] --> textDocument/clangd.fileStatus
+I[19:28:28.393] --> textDocument/clangd.fileStatus
+I[19:28:28.397] <-- clangd/inlayHints(26)
+I[19:28:28.397] --> textDocument/clangd.fileStatus
+I[19:28:28.406] --> workspace/semanticTokens/refresh(1)
+I[19:28:28.406] --> reply:clangd/inlayHints(26) 8 ms
+I[19:28:28.406] --> textDocument/clangd.fileStatus
+I[19:28:28.407] --> textDocument/clangd.fileStatus
+I[19:28:28.407] <-- reply(1)
+I[19:28:28.413] --> textDocument/publishDiagnostics
+I[19:28:28.413] --> textDocument/clangd.fileStatus
+I[19:28:28.492] <-- textDocument/semanticTokens/full/delta(27)
+I[19:28:28.492] --> reply:textDocument/semanticTokens/full/delta(27) 0 ms
+I[19:28:28.492] --> textDocument/clangd.fileStatus
+I[19:28:28.504] <-- textDocument/codeAction(28)
+I[19:28:28.504] --> reply:textDocument/codeAction(28) 0 ms
+I[19:28:28.504] --> textDocument/clangd.fileStatus
+I[19:28:28.601] <-- textDocument/documentSymbol(29)
+I[19:28:28.601] <-- textDocument/documentSymbol(30)
+I[19:28:28.601] --> reply:textDocument/documentSymbol(29) 0 ms
+I[19:28:28.601] --> reply:textDocument/documentSymbol(30) 0 ms
+I[19:28:28.601] --> textDocument/clangd.fileStatus
+I[19:28:28.604] <-- textDocument/codeAction(31)
+I[19:28:28.604] --> reply:textDocument/codeAction(31) 0 ms
+I[19:28:28.604] --> textDocument/clangd.fileStatus
+I[19:28:28.755] <-- textDocument/codeAction(32)
+I[19:28:28.755] --> reply:textDocument/codeAction(32) 0 ms
+I[19:28:28.755] --> textDocument/clangd.fileStatus
+I[19:28:29.050] <-- clangd/inlayHints(33)
+I[19:28:29.050] --> reply:clangd/inlayHints(33) 0 ms
+I[19:28:29.050] --> textDocument/clangd.fileStatus
+I[19:28:29.253] <-- textDocument/documentLink(34)
+I[19:28:29.253] --> reply:textDocument/documentLink(34) 0 ms
+I[19:28:29.253] --> textDocument/clangd.fileStatus
+I[19:28:29.614] <-- textDocument/didSave
+I[19:28:29.614] File version went from 2 to 2
+I[19:28:29.614] --> textDocument/clangd.fileStatus
+I[19:28:29.724] Failed to find compilation database for /home/anurag07raj/JS/main.cpp
+I[19:28:29.725] ASTWorker building file /home/anurag07raj/JS/main.cpp version 2 with command clangd fallback
+[/home/anurag07raj/JS]
+/usr/bin/clang -resource-dir=/usr/lib/llvm-14/lib/clang/14.0.6 -- /home/anurag07raj/JS/main.cpp
+I[19:28:29.728] --> textDocument/clangd.fileStatus
+I[19:28:29.730] --> textDocument/clangd.fileStatus
+I[19:28:29.730] --> textDocument/clangd.fileStatus
+I[19:28:29.731] --> textDocument/clangd.fileStatus
+I[19:28:30.048] <-- clangd/inlayHints(35)
+I[19:28:30.048] --> reply:clangd/inlayHints(35) 0 ms
+I[19:28:30.048] --> textDocument/clangd.fileStatus
+I[19:28:30.724] <-- textDocument/didChange
+I[19:28:30.724] --> textDocument/clangd.fileStatus
+I[19:28:30.824] <-- clangd/inlayHints(36)
+I[19:28:30.824] Failed to find compilation database for /home/anurag07raj/JS/main.cpp
+I[19:28:30.824] ASTWorker building file /home/anurag07raj/JS/main.cpp version 3 with command clangd fallback
+[/home/anurag07raj/JS]
+/usr/bin/clang -resource-dir=/usr/lib/llvm-14/lib/clang/14.0.6 -- /home/anurag07raj/JS/main.cpp
+I[19:28:30.826] --> textDocument/clangd.fileStatus
+I[19:28:30.833] --> textDocument/publishDiagnostics
+I[19:28:30.833] --> reply:clangd/inlayHints(36) 9 ms
+I[19:28:30.833] --> textDocument/clangd.fileStatus
+I[19:28:31.005] <-- textDocument/semanticTokens/full/delta(37)
+I[19:28:31.006] --> reply:textDocument/semanticTokens/full/delta(37) 0 ms
+I[19:28:31.006] --> textDocument/clangd.fileStatus
+I[19:28:31.079] <-- textDocument/didChange
+I[19:28:31.079] <-- textDocument/documentSymbol(38)
+I[19:28:31.079] Failed to find compilation database for /home/anurag07raj/JS/main.cpp
+I[19:28:31.080] ASTWorker building file /home/anurag07raj/JS/main.cpp version 4 with command clangd fallback
+[/home/anurag07raj/JS]
+/usr/bin/clang -resource-dir=/usr/lib/llvm-14/lib/clang/14.0.6 -- /home/anurag07raj/JS/main.cpp
+I[19:28:31.082] --> textDocument/clangd.fileStatus
+I[19:28:31.093] --> reply:textDocument/documentSymbol(38) 13 ms
+I[19:28:31.093] --> textDocument/clangd.fileStatus
+I[19:28:31.093] --> workspace/semanticTokens/refresh(2)
+I[19:28:31.093] --> textDocument/clangd.fileStatus
+I[19:28:31.094] --> textDocument/clangd.fileStatus
+I[19:28:31.095] <-- reply(2)
+I[19:28:31.100] --> textDocument/publishDiagnostics
+I[19:28:31.100] --> textDocument/clangd.fileStatus
+I[19:28:31.170] <-- clangd/inlayHints(39)
+I[19:28:31.170] --> reply:clangd/inlayHints(39) 0 ms
+I[19:28:31.170] --> textDocument/clangd.fileStatus
+I[19:28:31.202] <-- textDocument/didChange
+I[19:28:31.203] --> textDocument/clangd.fileStatus
+I[19:28:31.210] <-- textDocument/semanticTokens/full/delta(40)
+I[19:28:31.210] Failed to find compilation database for /home/anurag07raj/JS/main.cpp
+I[19:28:31.210] ASTWorker building file /home/anurag07raj/JS/main.cpp version 5 with command clangd fallback
+[/home/anurag07raj/JS]
+/usr/bin/clang -resource-dir=/usr/lib/llvm-14/lib/clang/14.0.6 -- /home/anurag07raj/JS/main.cpp
+I[19:28:31.212] --> textDocument/clangd.fileStatus
+I[19:28:31.219] --> reply:textDocument/semanticTokens/full/delta(40) 8 ms
+I[19:28:31.219] Skipping rebuild of the AST for /home/anurag07raj/JS/main.cpp, inputs are the same.
+I[19:28:31.219] --> textDocument/publishDiagnostics
+I[19:28:31.219] --> textDocument/clangd.fileStatus
+I[19:28:31.278] <-- textDocument/didChange
+I[19:28:31.279] --> textDocument/clangd.fileStatus
+I[19:28:31.328] Failed to find compilation database for /home/anurag07raj/JS/main.cpp
+I[19:28:31.329] ASTWorker building file /home/anurag07raj/JS/main.cpp version 6 with command clangd fallback
+[/home/anurag07raj/JS]
+/usr/bin/clang -resource-dir=/usr/lib/llvm-14/lib/clang/14.0.6 -- /home/anurag07raj/JS/main.cpp
+I[19:28:31.330] --> textDocument/clangd.fileStatus
+I[19:28:31.330] --> textDocument/clangd.fileStatus
+I[19:28:31.330] --> textDocument/clangd.fileStatus
+I[19:28:31.337] --> textDocument/publishDiagnostics
+I[19:28:31.337] --> textDocument/clangd.fileStatus
+I[19:28:31.368] <-- clangd/inlayHints(41)
+I[19:28:31.368] --> reply:clangd/inlayHints(41) 0 ms
+I[19:28:31.368] --> textDocument/clangd.fileStatus
+I[19:28:31.402] <-- textDocument/didChange
+I[19:28:31.403] --> textDocument/clangd.fileStatus
+I[19:28:31.452] Failed to find compilation database for /home/anurag07raj/JS/main.cpp
+I[19:28:31.453] ASTWorker building file /home/anurag07raj/JS/main.cpp version 7 with command clangd fallback
+[/home/anurag07raj/JS]
+/usr/bin/clang -resource-dir=/usr/lib/llvm-14/lib/clang/14.0.6 -- /home/anurag07raj/JS/main.cpp
+I[19:28:31.455] --> textDocument/clangd.fileStatus
+I[19:28:31.456] --> textDocument/clangd.fileStatus
+I[19:28:31.456] --> textDocument/clangd.fileStatus
+I[19:28:31.462] --> textDocument/publishDiagnostics
+I[19:28:31.462] --> textDocument/clangd.fileStatus
+I[19:28:31.490] <-- clangd/inlayHints(42)
+I[19:28:31.490] --> reply:clangd/inlayHints(42) 0 ms
+I[19:28:31.490] --> textDocument/clangd.fileStatus
+I[19:28:31.551] <-- textDocument/completion(43)
+I[19:28:31.555] <-- textDocument/semanticTokens/full/delta(44)
+I[19:28:31.555] --> textDocument/clangd.fileStatus
+I[19:28:31.563] Code complete: sema context TopLevel, query scopes [] (AnyScope=true), expected type <none>
+I[19:28:31.563] Code complete: 0 results from Sema, 0 from Index, 0 matched, 0 from identifiers, 0 returned.
+I[19:28:31.563] --> reply:textDocument/completion(43) 11 ms
+I[19:28:31.564] --> reply:textDocument/semanticTokens/full/delta(44) 9 ms
+I[19:28:31.564] --> textDocument/clangd.fileStatus
+I[19:28:31.739] <-- textDocument/documentSymbol(45)
+I[19:28:31.739] --> reply:textDocument/documentSymbol(45) 0 ms
+I[19:28:31.739] --> textDocument/clangd.fileStatus
+I[19:28:31.748] <-- textDocument/documentSymbol(46)
+I[19:28:31.748] --> reply:textDocument/documentSymbol(46) 0 ms
+I[19:28:31.748] --> textDocument/clangd.fileStatus
+I[19:28:31.817] <-- textDocument/codeAction(47)
+I[19:28:31.817] --> reply:textDocument/codeAction(47) 0 ms
+I[19:28:31.817] --> textDocument/clangd.fileStatus
+I[19:28:32.191] <-- clangd/inlayHints(48)
+I[19:28:32.192] --> reply:clangd/inlayHints(48) 0 ms
+I[19:28:32.192] --> textDocument/clangd.fileStatus
+I[19:28:32.393] <-- textDocument/documentLink(49)
+I[19:28:32.393] --> reply:textDocument/documentLink(49) 0 ms
+I[19:28:32.393] --> textDocument/clangd.fileStatus
+I[19:28:32.749] <-- textDocument/didSave
+I[19:28:32.749] File version went from 7 to 7
+I[19:28:32.749] --> textDocument/clangd.fileStatus
+I[19:28:32.799] Failed to find compilation database for /home/anurag07raj/JS/main.cpp
+I[19:28:32.799] ASTWorker building file /home/anurag07raj/JS/main.cpp version 7 with command clangd fallback
+[/home/anurag07raj/JS]
+/usr/bin/clang -resource-dir=/usr/lib/llvm-14/lib/clang/14.0.6 -- /home/anurag07raj/JS/main.cpp
+I[19:28:32.804] --> textDocument/clangd.fileStatus
+I[19:28:32.805] --> textDocument/clangd.fileStatus
+I[19:28:32.805] --> textDocument/clangd.fileStatus
+I[19:28:32.806] --> textDocument/clangd.fileStatus
+I[19:28:39.592] <-- textDocument/didChange
+I[19:28:39.592] --> textDocument/clangd.fileStatus
+I[19:28:39.643] Failed to find compilation database for /home/anurag07raj/JS/main.cpp
+I[19:28:39.643] ASTWorker building file /home/anurag07raj/JS/main.cpp version 8 with command clangd fallback
+[/home/anurag07raj/JS]
+/usr/bin/clang -resource-dir=/usr/lib/llvm-14/lib/clang/14.0.6 -- /home/anurag07raj/JS/main.cpp
+I[19:28:39.644] --> textDocument/clangd.fileStatus
+I[19:28:39.645] --> textDocument/clangd.fileStatus
+I[19:28:39.645] --> textDocument/clangd.fileStatus
+I[19:28:39.651] --> textDocument/publishDiagnostics
+I[19:28:39.651] --> textDocument/clangd.fileStatus
+I[19:28:39.661] <-- clangd/inlayHints(50)
+I[19:28:39.661] --> reply:clangd/inlayHints(50) 0 ms
+I[19:28:39.661] --> textDocument/clangd.fileStatus
+I[19:28:39.673] <-- textDocument/codeAction(51)
+I[19:28:39.673] --> reply:textDocument/codeAction(51) 0 ms
+I[19:28:39.673] --> textDocument/clangd.fileStatus
+I[19:28:39.717] <-- textDocument/didChange
+I[19:28:39.717] --> textDocument/clangd.fileStatus
+I[19:28:39.767] Failed to find compilation database for /home/anurag07raj/JS/main.cpp
+I[19:28:39.767] ASTWorker building file /home/anurag07raj/JS/main.cpp version 9 with command clangd fallback
+[/home/anurag07raj/JS]
+/usr/bin/clang -resource-dir=/usr/lib/llvm-14/lib/clang/14.0.6 -- /home/anurag07raj/JS/main.cpp
+I[19:28:39.769] --> textDocument/clangd.fileStatus
+I[19:28:39.770] --> textDocument/clangd.fileStatus
+I[19:28:39.770] --> textDocument/clangd.fileStatus
+I[19:28:39.778] --> textDocument/publishDiagnostics
+I[19:28:39.778] --> textDocument/clangd.fileStatus
+I[19:28:39.793] <-- clangd/inlayHints(52)
+I[19:28:39.793] --> reply:clangd/inlayHints(52) 0 ms
+I[19:28:39.793] --> textDocument/clangd.fileStatus
+I[19:28:39.840] <-- textDocument/didChange
+I[19:28:39.840] --> textDocument/clangd.fileStatus
+I[19:28:39.876] <-- textDocument/semanticTokens/full/delta(53)
+I[19:28:39.876] Failed to find compilation database for /home/anurag07raj/JS/main.cpp
+I[19:28:39.877] ASTWorker building file /home/anurag07raj/JS/main.cpp version 10 with command clangd fallback
+[/home/anurag07raj/JS]
+/usr/bin/clang -resource-dir=/usr/lib/llvm-14/lib/clang/14.0.6 -- /home/anurag07raj/JS/main.cpp
+I[19:28:39.878] --> textDocument/clangd.fileStatus
+I[19:28:39.889] --> reply:textDocument/semanticTokens/full/delta(53) 13 ms
+I[19:28:39.889] Skipping rebuild of the AST for /home/anurag07raj/JS/main.cpp, inputs are the same.
+I[19:28:39.889] --> textDocument/publishDiagnostics
+I[19:28:39.889] --> textDocument/clangd.fileStatus
+I[19:28:39.913] <-- clangd/inlayHints(54)
+I[19:28:39.913] --> reply:clangd/inlayHints(54) 0 ms
+I[19:28:39.913] --> textDocument/clangd.fileStatus
+I[19:28:39.953] <-- textDocument/didChange
+I[19:28:39.953] --> textDocument/clangd.fileStatus
+I[19:28:40.003] Failed to find compilation database for /home/anurag07raj/JS/main.cpp
+I[19:28:40.004] ASTWorker building file /home/anurag07raj/JS/main.cpp version 11 with command clangd fallback
+[/home/anurag07raj/JS]
+/usr/bin/clang -resource-dir=/usr/lib/llvm-14/lib/clang/14.0.6 -- /home/anurag07raj/JS/main.cpp
+I[19:28:40.005] --> textDocument/clangd.fileStatus
+I[19:28:40.005] --> textDocument/clangd.fileStatus
+I[19:28:40.014] --> workspace/semanticTokens/refresh(3)
+I[19:28:40.014] --> textDocument/clangd.fileStatus
+I[19:28:40.015] --> textDocument/clangd.fileStatus
+I[19:28:40.016] <-- reply(3)
+I[19:28:40.021] --> textDocument/publishDiagnostics
+I[19:28:40.021] --> textDocument/clangd.fileStatus
+I[19:28:40.025] <-- clangd/inlayHints(55)
+I[19:28:40.025] --> reply:clangd/inlayHints(55) 0 ms
+I[19:28:40.025] --> textDocument/clangd.fileStatus
+I[19:28:40.110] <-- textDocument/semanticTokens/full/delta(56)
+I[19:28:40.110] --> reply:textDocument/semanticTokens/full/delta(56) 0 ms
+I[19:28:40.110] --> textDocument/clangd.fileStatus
+I[19:28:40.204] <-- textDocument/didChange
+I[19:28:40.204] --> textDocument/clangd.fileStatus
+I[19:28:40.254] Failed to find compilation database for /home/anurag07raj/JS/main.cpp
+I[19:28:40.255] ASTWorker building file /home/anurag07raj/JS/main.cpp version 12 with command clangd fallback
+[/home/anurag07raj/JS]
+/usr/bin/clang -resource-dir=/usr/lib/llvm-14/lib/clang/14.0.6 -- /home/anurag07raj/JS/main.cpp
+I[19:28:40.256] --> textDocument/clangd.fileStatus
+I[19:28:40.256] --> textDocument/clangd.fileStatus
+I[19:28:40.257] --> textDocument/clangd.fileStatus
+I[19:28:40.263] --> textDocument/publishDiagnostics
+I[19:28:40.263] --> textDocument/clangd.fileStatus
+I[19:28:40.263] <-- clangd/inlayHints(57)
+I[19:28:40.263] --> reply:clangd/inlayHints(57) 0 ms
+I[19:28:40.263] --> textDocument/clangd.fileStatus
+I[19:28:40.452] <-- textDocument/semanticTokens/full/delta(58)
+I[19:28:40.452] --> reply:textDocument/semanticTokens/full/delta(58) 0 ms
+I[19:28:40.452] --> textDocument/clangd.fileStatus
+I[19:28:40.503] <-- textDocument/documentSymbol(59)
+I[19:28:40.504] --> reply:textDocument/documentSymbol(59) 0 ms
+I[19:28:40.504] --> textDocument/clangd.fileStatus
+I[19:28:40.507] <-- textDocument/documentSymbol(60)
+I[19:28:40.507] --> reply:textDocument/documentSymbol(60) 0 ms
+I[19:28:40.507] --> textDocument/clangd.fileStatus
+I[19:28:40.764] <-- textDocument/didChange
+I[19:28:40.764] --> textDocument/clangd.fileStatus
+I[19:28:40.814] Failed to find compilation database for /home/anurag07raj/JS/main.cpp
+I[19:28:40.814] ASTWorker building file /home/anurag07raj/JS/main.cpp version 13 with command clangd fallback
+[/home/anurag07raj/JS]
+/usr/bin/clang -resource-dir=/usr/lib/llvm-14/lib/clang/14.0.6 -- /home/anurag07raj/JS/main.cpp
+I[19:28:40.816] --> textDocument/clangd.fileStatus
+I[19:28:40.816] --> textDocument/clangd.fileStatus
+I[19:28:40.824] --> workspace/semanticTokens/refresh(4)
+I[19:28:40.824] --> textDocument/clangd.fileStatus
+I[19:28:40.825] <-- reply(4)
+I[19:28:40.830] --> textDocument/publishDiagnostics
+I[19:28:40.830] --> textDocument/clangd.fileStatus
+I[19:28:40.852] <-- clangd/inlayHints(61)
+I[19:28:40.853] --> reply:clangd/inlayHints(61) 0 ms
+I[19:28:40.853] --> textDocument/clangd.fileStatus
+I[19:28:40.901] <-- textDocument/didChange
+I[19:28:40.902] --> textDocument/clangd.fileStatus
+I[19:28:40.946] <-- textDocument/didChange
+I[19:28:40.946] --> textDocument/clangd.fileStatus
+I[19:28:40.968] <-- textDocument/semanticTokens/full/delta(62)
+I[19:28:40.968] Failed to find compilation database for /home/anurag07raj/JS/main.cpp
+I[19:28:40.969] ASTWorker building file /home/anurag07raj/JS/main.cpp version 15 with command clangd fallback
+[/home/anurag07raj/JS]
+/usr/bin/clang -resource-dir=/usr/lib/llvm-14/lib/clang/14.0.6 -- /home/anurag07raj/JS/main.cpp
+I[19:28:40.975] --> textDocument/clangd.fileStatus
+I[19:28:40.990] --> reply:textDocument/semanticTokens/full/delta(62) 21 ms
+I[19:28:40.990] Skipping rebuild of the AST for /home/anurag07raj/JS/main.cpp, inputs are the same.
+I[19:28:40.990] --> textDocument/publishDiagnostics
+I[19:28:40.990] --> textDocument/clangd.fileStatus
+I[19:28:41.027] <-- textDocument/didChange
+I[19:28:41.027] --> textDocument/clangd.fileStatus
+I[19:28:41.077] Failed to find compilation database for /home/anurag07raj/JS/main.cpp
+I[19:28:41.078] ASTWorker building file /home/anurag07raj/JS/main.cpp version 16 with command clangd fallback
+[/home/anurag07raj/JS]
+/usr/bin/clang -resource-dir=/usr/lib/llvm-14/lib/clang/14.0.6 -- /home/anurag07raj/JS/main.cpp
+I[19:28:41.079] --> textDocument/clangd.fileStatus
+I[19:28:41.080] --> textDocument/clangd.fileStatus
+I[19:28:41.080] --> textDocument/clangd.fileStatus
+I[19:28:41.086] --> textDocument/publishDiagnostics
+I[19:28:41.087] --> textDocument/clangd.fileStatus
+I[19:28:41.133] <-- clangd/inlayHints(63)
+I[19:28:41.134] --> reply:clangd/inlayHints(63) 0 ms
+I[19:28:41.134] --> textDocument/clangd.fileStatus
+I[19:28:41.184] <-- textDocument/completion(64)
+I[19:28:41.191] Code complete: sema context TopLevel, query scopes [] (AnyScope=true), expected type <none>
+I[19:28:41.192] Code complete: 0 results from Sema, 0 from Index, 0 matched, 0 from identifiers, 0 returned.
+I[19:28:41.192] --> reply:textDocument/completion(64) 7 ms
+I[19:28:41.323] <-- textDocument/semanticTokens/full/delta(65)
+I[19:28:41.324] --> reply:textDocument/semanticTokens/full/delta(65) 0 ms
+I[19:28:41.324] --> textDocument/clangd.fileStatus
+I[19:28:41.362] <-- textDocument/documentSymbol(66)
+I[19:28:41.362] --> reply:textDocument/documentSymbol(66) 0 ms
+I[19:28:41.362] --> textDocument/clangd.fileStatus
+I[19:28:41.364] <-- textDocument/documentSymbol(67)
+I[19:28:41.364] --> reply:textDocument/documentSymbol(67) 0 ms
+I[19:28:41.364] --> textDocument/clangd.fileStatus
+I[19:28:41.432] <-- textDocument/codeAction(68)
+I[19:28:41.433] --> reply:textDocument/codeAction(68) 0 ms
+I[19:28:41.433] --> textDocument/clangd.fileStatus
+I[19:28:41.815] <-- clangd/inlayHints(69)
+I[19:28:41.815] --> reply:clangd/inlayHints(69) 0 ms
+I[19:28:41.815] --> textDocument/clangd.fileStatus
+I[19:28:42.020] <-- textDocument/documentLink(70)
+I[19:28:42.020] --> reply:textDocument/documentLink(70) 0 ms
+I[19:28:42.020] --> textDocument/clangd.fileStatus
+I[19:28:42.372] <-- textDocument/didSave
+I[19:28:42.372] File version went from 16 to 16
+I[19:28:42.373] --> textDocument/clangd.fileStatus
+I[19:28:42.423] Failed to find compilation database for /home/anurag07raj/JS/main.cpp
+I[19:28:42.423] ASTWorker building file /home/anurag07raj/JS/main.cpp version 16 with command clangd fallback
+[/home/anurag07raj/JS]
+/usr/bin/clang -resource-dir=/usr/lib/llvm-14/lib/clang/14.0.6 -- /home/anurag07raj/JS/main.cpp
+I[19:28:42.428] --> textDocument/clangd.fileStatus
+I[19:28:42.429] --> textDocument/clangd.fileStatus
+I[19:28:42.429] --> textDocument/clangd.fileStatus
+I[19:28:42.430] --> textDocument/clangd.fileStatus
+I[19:28:42.616] <-- textDocument/didChange
+I[19:28:42.616] --> textDocument/clangd.fileStatus
+I[19:28:42.666] Failed to find compilation database for /home/anurag07raj/JS/main.cpp
+I[19:28:42.667] ASTWorker building file /home/anurag07raj/JS/main.cpp version 17 with command clangd fallback
+[/home/anurag07raj/JS]
+/usr/bin/clang -resource-dir=/usr/lib/llvm-14/lib/clang/14.0.6 -- /home/anurag07raj/JS/main.cpp
+I[19:28:42.668] --> textDocument/clangd.fileStatus
+I[19:28:42.668] --> textDocument/clangd.fileStatus
+I[19:28:42.668] --> textDocument/clangd.fileStatus
+I[19:28:42.675] --> textDocument/publishDiagnostics
+I[19:28:42.675] --> textDocument/clangd.fileStatus
+I[19:28:42.699] <-- textDocument/codeAction(71)
+I[19:28:42.699] --> reply:textDocument/codeAction(71) 0 ms
+I[19:28:42.699] --> textDocument/clangd.fileStatus
+I[19:28:42.702] <-- clangd/inlayHints(72)
+I[19:28:42.702] --> reply:clangd/inlayHints(72) 0 ms
+I[19:28:42.702] --> textDocument/clangd.fileStatus
+I[19:28:42.754] <-- textDocument/didChange
+I[19:28:42.755] --> textDocument/clangd.fileStatus
+I[19:28:42.804] Failed to find compilation database for /home/anurag07raj/JS/main.cpp
+I[19:28:42.805] ASTWorker building file /home/anurag07raj/JS/main.cpp version 18 with command clangd fallback
+[/home/anurag07raj/JS]
+/usr/bin/clang -resource-dir=/usr/lib/llvm-14/lib/clang/14.0.6 -- /home/anurag07raj/JS/main.cpp
+I[19:28:42.807] --> textDocument/clangd.fileStatus
+I[19:28:42.815] --> textDocument/publishDiagnostics
+I[19:28:42.815] --> textDocument/clangd.fileStatus
+I[19:28:42.882] <-- textDocument/didChange
+I[19:28:42.882] --> textDocument/clangd.fileStatus
+I[19:28:42.906] <-- textDocument/semanticTokens/full/delta(73)
+I[19:28:42.907] Failed to find compilation database for /home/anurag07raj/JS/main.cpp
+I[19:28:42.907] ASTWorker building file /home/anurag07raj/JS/main.cpp version 19 with command clangd fallback
+[/home/anurag07raj/JS]
+/usr/bin/clang -resource-dir=/usr/lib/llvm-14/lib/clang/14.0.6 -- /home/anurag07raj/JS/main.cpp
+I[19:28:42.908] --> textDocument/clangd.fileStatus
+I[19:28:42.915] --> reply:textDocument/semanticTokens/full/delta(73) 8 ms
+I[19:28:42.915] Skipping rebuild of the AST for /home/anurag07raj/JS/main.cpp, inputs are the same.
+I[19:28:42.915] --> textDocument/publishDiagnostics
+I[19:28:42.915] --> textDocument/clangd.fileStatus
+I[19:28:42.991] <-- textDocument/didChange
+I[19:28:42.991] --> textDocument/clangd.fileStatus
+I[19:28:43.041] Failed to find compilation database for /home/anurag07raj/JS/main.cpp
+I[19:28:43.041] ASTWorker building file /home/anurag07raj/JS/main.cpp version 20 with command clangd fallback
+[/home/anurag07raj/JS]
+/usr/bin/clang -resource-dir=/usr/lib/llvm-14/lib/clang/14.0.6 -- /home/anurag07raj/JS/main.cpp
+I[19:28:43.043] --> textDocument/clangd.fileStatus
+I[19:28:43.043] --> textDocument/clangd.fileStatus
+I[19:28:43.052] --> workspace/semanticTokens/refresh(5)
+I[19:28:43.052] --> textDocument/clangd.fileStatus
+I[19:28:43.052] --> textDocument/clangd.fileStatus
+I[19:28:43.054] <-- reply(5)
+I[19:28:43.059] --> textDocument/publishDiagnostics
+I[19:28:43.059] --> textDocument/clangd.fileStatus
+I[19:28:43.086] <-- textDocument/didChange
+I[19:28:43.087] --> textDocument/clangd.fileStatus
+I[19:28:43.093] <-- textDocument/codeAction(74)
+I[19:28:43.093] Failed to find compilation database for /home/anurag07raj/JS/main.cpp
+I[19:28:43.093] ASTWorker building file /home/anurag07raj/JS/main.cpp version 21 with command clangd fallback
+[/home/anurag07raj/JS]
+/usr/bin/clang -resource-dir=/usr/lib/llvm-14/lib/clang/14.0.6 -- /home/anurag07raj/JS/main.cpp
+I[19:28:43.095] --> textDocument/clangd.fileStatus
+I[19:28:43.102] --> textDocument/publishDiagnostics
+I[19:28:43.102] --> reply:textDocument/codeAction(74) 9 ms
+I[19:28:43.102] --> textDocument/clangd.fileStatus
+I[19:28:43.135] <-- textDocument/semanticTokens/full/delta(75)
+I[19:28:43.135] --> reply:textDocument/semanticTokens/full/delta(75) 0 ms
+I[19:28:43.135] --> textDocument/clangd.fileStatus
+I[19:28:43.210] <-- textDocument/didChange
+I[19:28:43.211] --> textDocument/clangd.fileStatus
+I[19:28:43.260] Failed to find compilation database for /home/anurag07raj/JS/main.cpp
+I[19:28:43.260] ASTWorker building file /home/anurag07raj/JS/main.cpp version 22 with command clangd fallback
+[/home/anurag07raj/JS]
+/usr/bin/clang -resource-dir=/usr/lib/llvm-14/lib/clang/14.0.6 -- /home/anurag07raj/JS/main.cpp
+I[19:28:43.262] --> textDocument/clangd.fileStatus
+I[19:28:43.262] --> textDocument/clangd.fileStatus
+I[19:28:43.262] --> textDocument/clangd.fileStatus
+I[19:28:43.268] --> textDocument/publishDiagnostics
+I[19:28:43.268] --> textDocument/clangd.fileStatus
+I[19:28:43.303] <-- clangd/inlayHints(76)
+I[19:28:43.303] --> reply:clangd/inlayHints(76) 0 ms
+I[19:28:43.303] --> textDocument/clangd.fileStatus
+I[19:28:43.489] <-- textDocument/semanticTokens/full/delta(77)
+I[19:28:43.489] --> reply:textDocument/semanticTokens/full/delta(77) 0 ms
+I[19:28:43.489] --> textDocument/clangd.fileStatus
+I[19:28:43.541] <-- textDocument/documentSymbol(78)
+I[19:28:43.541] <-- textDocument/documentSymbol(79)
+I[19:28:43.541] --> reply:textDocument/documentSymbol(78) 0 ms
+I[19:28:43.541] --> reply:textDocument/documentSymbol(79) 0 ms
+I[19:28:43.541] --> textDocument/clangd.fileStatus
+I[19:28:43.993] <-- clangd/inlayHints(80)
+I[19:28:43.993] --> reply:clangd/inlayHints(80) 0 ms
+I[19:28:43.993] --> textDocument/clangd.fileStatus
+I[19:28:44.194] <-- textDocument/documentLink(81)
+I[19:28:44.194] --> reply:textDocument/documentLink(81) 0 ms
+I[19:28:44.194] --> textDocument/clangd.fileStatus
+I[19:28:44.557] <-- textDocument/didSave
+I[19:28:44.557] File version went from 22 to 22
+I[19:28:44.557] --> textDocument/clangd.fileStatus
+I[19:28:44.608] Failed to find compilation database for /home/anurag07raj/JS/main.cpp
+I[19:28:44.608] ASTWorker building file /home/anurag07raj/JS/main.cpp version 22 with command clangd fallback
+[/home/anurag07raj/JS]
+/usr/bin/clang -resource-dir=/usr/lib/llvm-14/lib/clang/14.0.6 -- /home/anurag07raj/JS/main.cpp
+I[19:28:44.612] --> textDocument/clangd.fileStatus
+I[19:28:44.612] --> textDocument/clangd.fileStatus
+I[19:28:44.613] --> textDocument/clangd.fileStatus
+I[19:28:44.614] --> textDocument/clangd.fileStatus

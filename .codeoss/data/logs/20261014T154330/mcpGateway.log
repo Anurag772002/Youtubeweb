@@ -1,0 +1,5 @@
+2026-10-14 15:43:30.523 [info] [McpGatewayService] Initialized
+2026-10-14 15:43:50.628 [info] [McpGateway][Channel] Client disconnected: [object Object], cleaning up gateways
+2026-10-14 16:30:54.874 [info] [McpGateway][Channel] Client disconnected: [object Object], cleaning up gateways
+2026-10-14 16:51:15.115 [info] [McpGateway][Channel] Client disconnected: [object Object], cleaning up gateways
+2026-10-14 16:57:54.054 [info] [McpGateway][Channel] Client disconnected: [object Object], cleaning up gateways

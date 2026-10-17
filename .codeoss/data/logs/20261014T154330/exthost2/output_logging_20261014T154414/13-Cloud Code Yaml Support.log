@@ -1,0 +1,5 @@
+[Error - 3:44:48 PM] (node:1651) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[Error - 3:44:49 PM] (node:1651) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+[Error - 3:46:46 PM] Failed to load entities from /home/anurag07raj/.codeoss/extensions/.cee00f2f-1b60-46a4-be3e-64cf51924ea8/package.json: Error: ENOENT: no such file or directory, open '/home/anurag07raj/.codeoss/extensions/.cee00f2f-1b60-46a4-be3e-64cf51924ea8/package.json'
+[Error - 3:46:46 PM] Failed to load entities from /home/anurag07raj/.codeoss/extensions/.cee00f2f-1b60-46a4-be3e-64cf51924ea8/package.nls.json: Error: ENOENT: no such file or directory, open '/home/anurag07raj/.codeoss/extensions/.cee00f2f-1b60-46a4-be3e-64cf51924ea8/package.nls.json'

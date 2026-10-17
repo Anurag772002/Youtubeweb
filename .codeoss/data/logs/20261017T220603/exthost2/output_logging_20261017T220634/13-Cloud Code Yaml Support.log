@@ -1,0 +1,6 @@
+[Error - 10:07:08 PM] (node:2507) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[Error - 10:07:09 PM] (node:2507) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+[Error - 10:07:17 PM] Failed to load entities from /home/anurag07raj/node_modules/typescript/package.json: Error: ENOENT: no such file or directory, open '/home/anurag07raj/node_modules/typescript/package.json'
+[Error - 10:08:40 PM] Failed to load entities from /home/anurag07raj/package.json: Error: ENOENT: no such file or directory, open '/home/anurag07raj/package.json'
+[Error - 10:08:54 PM] Failed to load entities from /home/anurag07raj/tsconfig.json: Error: ENOENT: no such file or directory, open '/home/anurag07raj/tsconfig.json'

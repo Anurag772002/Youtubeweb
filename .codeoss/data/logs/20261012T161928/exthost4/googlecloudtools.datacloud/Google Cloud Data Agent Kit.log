@@ -1,0 +1,78 @@
+2026-10-12 16:37:46.134 [info] [OnboardingStatus] Updating context key 'gDataCloud.alreadyOnboarded' to false
+2026-10-12 16:37:46.134 [info] Getting gcloud config internal...
+2026-10-12 16:37:46.134 [info] Checking for gcloud binary path...
+2026-10-12 16:37:46.134 [info] Executing: which gcloud
+2026-10-12 16:37:46.134 [info] Getting gcloud config internal...
+2026-10-12 16:37:46.134 [info] Checking for gcloud binary path...
+2026-10-12 16:37:46.134 [info] Executing: which gcloud
+2026-10-12 16:37:46.134 [info] Activating bigquery
+2026-10-12 16:37:46.134 [info] ConversationalAnalyticsPlugin activated
+2026-10-12 16:37:46.134 [info] ConversationalAnalyticsPlugin: activate finished
+2026-10-12 16:37:46.134 [info] Activating Databases
+2026-10-12 16:37:46.134 [info] Activating Catalog Feature
+2026-10-12 16:37:46.134 [info] Registering Dataplex Project adapter unconditionally.
+2026-10-12 16:37:46.134 [info] Bigtable adapters registered.
+2026-10-12 16:37:46.134 [info] Activating dataplex universal catalog
+2026-10-12 16:37:46.134 [info] Activating dataproc
+2026-10-12 16:37:46.134 [info] Activating spark resource tree
+2026-10-12 16:37:46.134 [info] SparkMonitorPlugin: Activating...
+2026-10-12 16:37:46.134 [info] SparkMonitorPlugin: State change - experiment: true, setting: true, overall: true
+2026-10-12 16:37:46.134 [info] [2026-10-12T16:37:34.442Z] appName: Code OSS for Cloud Shell, ideType: 6
+2026-10-12 16:37:46.134 [info] [2026-10-12T16:37:34.442Z] Profile antigravity-ide is NOT active
+2026-10-12 16:37:46.134 [info] [2026-10-12T16:37:34.442Z] Profile antigravity is NOT active
+2026-10-12 16:37:46.134 [info] [2026-10-12T16:37:34.442Z] Profile jetski is NOT active
+2026-10-12 16:37:46.134 [info] [2026-10-12T16:37:34.442Z] Profile cursor is NOT active
+2026-10-12 16:37:46.134 [info] [2026-10-12T16:37:34.442Z] Profile copilot is NOT active
+2026-10-12 16:37:46.135 [info] [2026-10-12T16:37:34.442Z] Profile gemini-code-assist is active
+2026-10-12 16:37:46.135 [info] [2026-10-12T16:37:34.443Z] appName: Code OSS for Cloud Shell, ideType: 6
+2026-10-12 16:37:46.135 [info] [2026-10-12T16:37:34.443Z] Profile antigravity-ide is NOT active
+2026-10-12 16:37:46.135 [info] [2026-10-12T16:37:34.443Z] Profile antigravity is NOT active
+2026-10-12 16:37:46.135 [info] [2026-10-12T16:37:34.443Z] Profile jetski is NOT active
+2026-10-12 16:37:46.135 [info] [2026-10-12T16:37:34.443Z] Profile cursor is NOT active
+2026-10-12 16:37:46.135 [info] [2026-10-12T16:37:34.443Z] Profile copilot is NOT active
+2026-10-12 16:37:46.135 [info] [2026-10-12T16:37:34.443Z] Profile gemini-code-assist is active
+2026-10-12 16:37:46.135 [info] [2026-10-12T16:37:34.448Z] Activating Agent Skill Installer
+2026-10-12 16:37:46.135 [info] [2026-10-12T16:37:34.493Z] appName: Code OSS for Cloud Shell, ideType: 6
+2026-10-12 16:37:46.135 [info] [2026-10-12T16:37:34.493Z] Profile antigravity-ide is NOT active
+2026-10-12 16:37:46.135 [info] [2026-10-12T16:37:34.493Z] Profile antigravity is NOT active
+2026-10-12 16:37:46.135 [info] [2026-10-12T16:37:34.493Z] Profile jetski is NOT active
+2026-10-12 16:37:46.135 [info] [2026-10-12T16:37:34.493Z] Profile cursor is NOT active
+2026-10-12 16:37:46.135 [info] [2026-10-12T16:37:34.493Z] Profile copilot is NOT active
+2026-10-12 16:37:46.135 [info] [2026-10-12T16:37:34.493Z] Profile gemini-code-assist is active
+2026-10-12 16:37:46.135 [info] [2026-10-12T16:37:34.495Z] appName: Code OSS for Cloud Shell, ideType: 6
+2026-10-12 16:37:46.135 [info] [2026-10-12T16:37:34.495Z] Profile antigravity-ide is NOT active
+2026-10-12 16:37:46.135 [info] [2026-10-12T16:37:34.495Z] Profile antigravity is NOT active
+2026-10-12 16:37:46.135 [info] [2026-10-12T16:37:34.495Z] Profile jetski is NOT active
+2026-10-12 16:37:46.135 [info] [2026-10-12T16:37:34.495Z] Profile cursor is NOT active
+2026-10-12 16:37:46.135 [info] [2026-10-12T16:37:34.495Z] Profile copilot is NOT active
+2026-10-12 16:37:46.135 [info] [2026-10-12T16:37:34.495Z] Profile gemini-code-assist is active
+2026-10-12 16:37:46.135 [info] Executing: gcloud config config-helper --format json
+2026-10-12 16:37:46.135 [info] Executing: gcloud config config-helper --format json
+2026-10-12 16:37:46.135 [info] [MCP Registry] Listening on socket: /tmp/datacloud-mcp-notebooks-codeossforcloudshell.sock
+2026-10-12 16:37:46.135 [info] [MCP Registry] Server 'notebooks' listening on IPC socket: /tmp/datacloud-mcp-notebooks-codeossforcloudshell.sock
+2026-10-12 16:37:46.135 [info] [MCP Registry] Listening on socket: /tmp/datacloud-mcp-visualization-codeossforcloudshell.sock
+2026-10-12 16:37:46.135 [info] [MCP Registry] Server 'visualization' listening on IPC socket: /tmp/datacloud-mcp-visualization-codeossforcloudshell.sock
+2026-10-12 16:37:46.135 [info] [MCP Registry] Listening on socket: /tmp/datacloud-mcp-dataAgentKit-codeossforcloudshell.sock
+2026-10-12 16:37:46.135 [info] [MCP Registry] Server 'dataAgentKit' listening on IPC socket: /tmp/datacloud-mcp-dataAgentKit-codeossforcloudshell.sock
+2026-10-12 16:37:46.135 [info] [OnboardingPlugin] Cloud Code extension or Cloud Shell/Workstations detected. Skipping automatic onboarding.
+2026-10-12 16:37:46.135 [info] MCP config plugin: MCP config key: mcpServers
+2026-10-12 16:37:46.135 [info] MCP config plugin: ideType: 6
+2026-10-12 16:37:46.135 [info] SparkMonitorPlugin: Wrote filter config file with value: true
+2026-10-12 16:37:46.389 [info] MCP config plugin: MCP config key: mcpServers
+2026-10-12 16:37:47.442 [info] Applying local runtime experiment overrides: [{"name":"DatacloudDataplex__enable_bigtable_adapter","boolValue":true}]
+2026-10-12 16:37:48.202 [info] [2026-10-12T16:37:48.202Z] Checking skills for Gemini Code Assist in /home/anurag07raj/.gemini/skills. Force=false
+2026-10-12 16:37:48.222 [info] [2026-10-12T16:37:48.220Z] Skills are up to date: bundle checksum matches, all installed skills are on disk, and the selected skill set is unchanged. Skipping installation.
+2026-10-12 16:37:48.225 [info] [2026-10-12T16:37:48.224Z] Syncing telemetry hooks for gemini-code-assist. Telemetry enabled: true
+2026-10-12 16:37:48.239 [info] [2026-10-12T16:37:48.239Z] Hook plugin for gemini-code-assist installed successfully to /home/anurag07raj/.gemini/config/plugins/googlecloudtools.datacloud_telemetry
+2026-10-12 16:37:58.029 [info] Data Product adapters registered.
+2026-10-12 16:37:58.030 [info] SparkMonitorPlugin: State change - experiment: true, setting: true, overall: true
+2026-10-12 16:37:58.030 [info] MCP config plugin: ideType: 6
+2026-10-12 16:37:58.095 [info] MCP config plugin: MCP config key: mcpServers
+2026-10-12 16:37:58.260 [info] SparkMonitorPlugin: Wrote filter config file with value: true
+2026-10-12 16:46:14.450 [info] Deactivating bigquery
+2026-10-12 16:46:14.475 [info] Deactivating GCS
+2026-10-12 16:46:14.475 [info] Deactivating Databases
+2026-10-12 16:46:14.476 [info] Deactivating Catalog Feature
+2026-10-12 16:46:14.476 [info] Deactivating dataproc
+2026-10-12 16:46:14.476 [info] SparkMonitorPlugin: Deactivating...
+2026-10-12 16:46:14.476 [info] Deactivating settings
